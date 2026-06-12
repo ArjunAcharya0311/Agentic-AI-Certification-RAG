@@ -1,0 +1,301 @@
+customer_key,customer_id,first_name,last_name,full_name,date_of_birth,age,gender,email,phone_number,address_line,city,state,postal_code,customer_segment,risk_segment,kyc_status,acquisition_channel,acquisition_date,tenure_months,is_active
+5ba7b2ce118d7127bfc6cb81e047d335,CUST00001,William,Martin,William Martin,1984-12-09,41,X,user1@example.com,+15085320828,2693 Pine Ave,New York,NY,24168,affluent,low,verified,referral,2019-10-07,81,true
+9d8ff3f13ae2721eb75a6981f06f6361,CUST00002,Jessica,Brown,Jessica Brown,1959-10-23,66,M,user2@example.com,+19946948952,9847 Maple Ave,Philadelphia,PA,84177,mass,medium,failed,referral,2024-12-07,18,true
+46ae12de181753d72e6c14d61dade9e6,CUST00003,Mei,Brown,Mei Brown,1996-06-01,30,F,user3@example.com,+16126551191,7542 Cedar Ave,Atlanta,GA,67080,mass,high,verified,referral,2023-02-17,40,true
+4c4d3f0eae272542689c659c2b2e23a4,CUST00004,Jessica,Clark,Jessica Clark,2001-10-09,24,F,user4@example.com,+17492954988,7395 Cedar Ave,Miami,FL,70910,affluent,high,pending,mobile,2025-07-27,10,true
+76ee86a36c3936c20da89d60279ecb87,CUST00005,Thomas,Hernandez,Thomas Hernandez,1975-03-16,51,M,user5@example.com,+19306528570,4536 Lake Ave,Charlotte,NC,11330,affluent,low,verified,online,2018-08-28,94,true
+46b7b316ee9bc86e850f7d326453a9e8,CUST00006,Mei,Anderson,Mei Anderson,2003-04-23,23,F,user6@example.com,+12399661102,3640 Hill Ave,Chicago,IL,41890,mass,high,verified,referral,2024-08-18,22,true
+2605683502096ee939b5fc7966db49c4,CUST00007,Priya,Rodriguez,Priya Rodriguez,2002-09-11,23,M,user7@example.com,+13079770569,1986 Cedar Ave,Detroit,MI,51359,mass,high,verified,online,2025-11-05,7,true
+c56117e4a136f3923d702bdcb17eb96a,CUST00008,Sofia,Martin,Sofia Martin,1972-12-19,53,M,user8@example.com,+16211261115,3190 Pine Ave,Columbus,OH,39816,mass,low,verified,branch,2021-12-16,54,true
+8cd3bd20f15537d27925dab729152f33,CUST00009,David,Lee,David Lee,1957-01-18,69,F,user9@example.com,+16735577866,210 Lake Ave,San Francisco,CA,47268,affluent,medium,pending,mobile,2026-03-09,3,true
+f29a9154a80439937d097c4111bb7adb,CUST00010,Mei,Williams,Mei Williams,1985-02-27,41,X,user10@example.com,+18998416012,888 Cedar Ave,Seattle,WA,29555,affluent,medium,verified,online,2020-01-09,78,true
+b3fa46afe4a228dfff5ee156a29e8550,CUST00011,Joseph,Harris,Joseph Harris,1981-10-20,44,X,user11@example.com,+13633711193,7263 Pine Ave,Denver,CO,87139,affluent,medium,failed,branch,2019-09-25,81,true
+77ae467c924bef1153522c33acb9a7e6,CUST00012,Jessica,Garcia,Jessica Garcia,1968-05-22,58,X,user12@example.com,+12322401182,53 Hill Ave,Dallas,TX,69048,private,high,pending,mobile,2019-04-21,86,true
+7fefeb7d03b02e2450c41cf7a9fd6450,CUST00013,John,Perez,John Perez,2000-05-23,26,M,user13@example.com,+15968167735,9673 Cedar Ave,Phoenix,AZ,65723,mass,high,verified,online,2018-04-10,99,true
+d7bffb673ac858854c1d663c698bab49,CUST00014,Liam,Chen,Liam Chen,1958-03-26,68,M,user14@example.com,+13886149718,7689 Pine Ave,Austin,TX,62757,mass,high,failed,referral,2022-03-03,52,true
+0ddb8c79feb93902d24217424987c714,CUST00015,Thomas,Smith,Thomas Smith,1957-07-24,68,F,user15@example.com,+17278190174,9434 Lake Ave,Boston,MA,12719,private,medium,failed,branch,2025-02-20,15,true
+4b37600e8857d8fcdf42454f8dd8e96b,CUST00016,Olivia,Wilson,Olivia Wilson,1996-08-09,29,F,user16@example.com,+16162060546,7710 Pine Ave,New York,NY,63523,mass,medium,verified,online,2020-08-17,70,true
+cd20b01e22d52eb1f6e95306f1ed6211,CUST00017,Fatima,Johnson,Fatima Johnson,1986-05-22,40,F,user17@example.com,+12378213925,4145 Pine Ave,Philadelphia,PA,25194,affluent,high,verified,referral,2023-07-23,35,true
+1b590702b52c95a140376a944ba71555,CUST00018,Arjun,Harris,Arjun Harris,1988-06-20,38,F,user18@example.com,+12874275988,9008 Cedar Ave,Atlanta,GA,47752,affluent,medium,verified,branch,2024-01-07,29,true
+b636d1667fcad39368b5e903a1a4f1ec,CUST00019,Jennifer,Davis,Jennifer Davis,1974-09-01,51,F,user19@example.com,+18276870893,1934 Cedar Ave,Miami,FL,75323,private,medium,failed,mobile,2021-12-06,54,true
+5390bc4fa77cda8c6c702f85d85f32da,CUST00020,Richard,Chen,Richard Chen,1970-08-18,55,X,user20@example.com,+18477845302,2246 Maple Ave,Charlotte,NC,46208,affluent,medium,failed,mobile,2024-08-16,22,true
+826e7888f0450fe1506c65af4ec805f9,CUST00021,Mei,Patel,Mei Patel,1974-10-19,51,M,user21@example.com,+18212873752,7945 Pine Ave,Chicago,IL,53573,affluent,high,pending,referral,2018-05-24,98,true
+feda5d9f09fa3b9c5a3ae923b13a6174,CUST00022,Mark,Johnson,Mark Johnson,1970-10-13,55,M,user22@example.com,+15198484273,6256 Hill Ave,Detroit,MI,96991,private,low,pending,branch,2023-04-23,38,true
+0bea4df67c9f15535246869d45beb6f6,CUST00023,Michael,Taylor,Michael Taylor,1976-02-28,50,F,user23@example.com,+16360884728,2371 Hill Ave,Columbus,OH,95823,mass,low,pending,mobile,2020-09-19,69,true
+a85af0b04a733f6abfe7a2dd733ebe93,CUST00024,Omar,Gonzalez,Omar Gonzalez,1980-11-03,45,M,user24@example.com,+18987049255,8004 Lake Ave,San Francisco,CA,14705,affluent,low,verified,mobile,2023-10-23,32,true
+32a6470aaef4f47df1750766ced4f054,CUST00025,Michael,Anderson,Michael Anderson,1982-02-25,44,M,user25@example.com,+14980712298,484 Maple Ave,Seattle,WA,52516,mass,medium,verified,mobile,2021-12-03,55,true
+3e4c960cc52a5efcf3cfe795206bebb7,CUST00026,Barbara,Garcia,Barbara Garcia,1988-07-19,37,M,user26@example.com,+16634133769,6277 Lake Ave,Denver,CO,99539,mass,medium,failed,online,2024-03-08,27,true
+00052d1130899aa254cf6b5533950bf0,CUST00027,Priya,Nguyen,Priya Nguyen,1971-08-09,54,M,user27@example.com,+19205283887,2598 Maple Ave,Dallas,TX,67898,mass,high,verified,referral,2021-08-21,58,true
+03a5e878808b44fb0e720259fe04a6da,CUST00028,Michael,Davis,Michael Davis,1974-04-13,52,F,user28@example.com,+14456389272,9427 Pine Ave,Phoenix,AZ,48696,mass,medium,verified,branch,2022-08-28,46,true
+3861dba1e8296f35e0f8c2ddf144a337,CUST00029,Noah,Sanchez,Noah Sanchez,1986-05-25,40,M,user29@example.com,+17235584614,3125 Lake Ave,Austin,TX,42850,private,low,verified,branch,2018-10-24,92,true
+b27988002f29ab4c6d2283e576997b98,CUST00030,Chris,Hernandez,Chris Hernandez,1992-06-24,33,F,user30@example.com,+12754368373,2175 Lake Ave,Boston,MA,57953,affluent,high,verified,online,2022-08-02,46,true
+dcba2dd11ff5d58c2b5470cca12bbb1b,CUST00031,Linda,Anderson,Linda Anderson,1973-12-28,52,F,user31@example.com,+16899514076,3706 Hill Ave,New York,NY,83048,mass,low,pending,branch,2022-08-26,46,true
+4d192a4de92ba0cba6a4f0fe8cff4f64,CUST00032,Thomas,Jackson,Thomas Jackson,1984-06-22,41,F,user32@example.com,+19827222699,6096 Maple Ave,Philadelphia,PA,98452,mass,medium,verified,mobile,2022-09-04,45,true
+e9190185aa0b0e0489a09b455e905c11,CUST00033,Mark,Brown,Mark Brown,1995-08-23,30,M,user33@example.com,+16489730356,619 Pine Ave,Atlanta,GA,74569,mass,low,verified,online,2021-11-03,56,true
+d6ff6e9c889ac59a8a25f689b4b9b2cf,CUST00034,Mark,Jackson,Mark Jackson,1997-12-23,28,M,user34@example.com,+15802823261,1632 Hill Ave,Miami,FL,90694,affluent,medium,verified,mobile,2024-08-12,22,true
+46b6e60d1c7c10faecd3f0b7b14cc187,CUST00035,Lisa,Moore,Lisa Moore,1970-06-04,56,M,user35@example.com,+12260060661,4530 Cedar Ave,Charlotte,NC,26011,affluent,low,verified,branch,2021-08-15,58,true
+7c0ff4e20f73e79456c8c32d30d9ea6a,CUST00036,Fatima,Miller,Fatima Miller,1963-10-07,62,X,user36@example.com,+17222471295,3827 Pine Ave,Chicago,IL,29340,affluent,low,verified,online,2018-06-08,97,true
+e2bc6cca9b72cc4e1daceab4bb2cdbba,CUST00037,David,Smith,David Smith,1966-02-22,60,M,user37@example.com,+19687925599,3908 Lake Ave,Detroit,MI,52437,mass,low,verified,branch,2020-09-09,70,true
+80310b4d40e37d6b8044d97d3718075e,CUST00038,Arjun,Harris,Arjun Harris,1988-02-24,38,M,user38@example.com,+18499307527,1796 Hill Ave,Columbus,OH,76039,mass,high,verified,mobile,2020-12-14,66,true
+9e0bf1c101b8babf1a4bf84b2d8c9d88,CUST00039,Michael,Thomas,Michael Thomas,1958-08-28,67,F,user39@example.com,+16610607501,1333 Pine Ave,San Francisco,CA,89730,mass,low,verified,mobile,2025-11-01,7,true
+fbca1b3ce81749a58ffb646942056db0,CUST00040,Noah,Wilson,Noah Wilson,1993-09-10,32,F,user40@example.com,+19701289085,1884 Lake Ave,Seattle,WA,38183,affluent,medium,verified,referral,2025-11-27,6,true
+50bdd7013abf48de4f0974efe4f99dca,CUST00041,Daniel,Perez,Daniel Perez,1981-12-04,44,M,user41@example.com,+17902577929,2510 Hill Ave,Denver,CO,18799,mass,low,verified,referral,2023-08-13,34,true
+9e0f37750951b623a61e13113d2e45c4,CUST00042,Fatima,Moore,Fatima Moore,1978-03-18,48,M,user42@example.com,+14877685081,6740 Pine Ave,Dallas,TX,97207,affluent,low,verified,mobile,2019-12-24,78,true
+6f21c43d18d6e8c76d35c9615455fed6,CUST00043,Joseph,Patel,Joseph Patel,1987-04-05,39,F,user43@example.com,+17798695438,9123 Pine Ave,Phoenix,AZ,25058,mass,high,verified,referral,2023-02-19,40,true
+cad2c035244d57167a3135eebf8a69aa,CUST00044,Sarah,Smith,Sarah Smith,1956-10-22,69,M,user44@example.com,+17468654674,5072 Pine Ave,Austin,TX,56009,mass,low,verified,referral,2025-08-29,9,true
+968d56f3b9cc1fd3e0674463b69bca93,CUST00045,Susan,Gonzalez,Susan Gonzalez,1995-01-03,31,F,user45@example.com,+13948393831,2588 Pine Ave,Boston,MA,50846,private,medium,failed,branch,2019-03-24,87,true
+01cfd7b489ce7d51ea66365e0ac62c05,CUST00046,Sarah,Anderson,Sarah Anderson,2003-10-02,22,F,user46@example.com,+18380868447,7252 Hill Ave,New York,NY,45804,mass,high,verified,mobile,2018-03-06,100,true
+08e6d2ccd0610fcbb0a1ac351fa0c575,CUST00047,Karen,Johnson,Karen Johnson,1998-11-19,27,M,user47@example.com,+17992610633,9829 Maple Ave,Philadelphia,PA,11007,mass,medium,verified,online,2024-02-10,28,true
+ff618e4cf0b1d7e1a8a5a14c4f9d167f,CUST00048,Barbara,Jones,Barbara Jones,1962-01-16,64,F,user48@example.com,+18582391063,3780 Lake Ave,Atlanta,GA,83233,private,medium,verified,referral,2022-05-11,49,true
+13eeaf0a8739c93b4953db33548dcca4,CUST00049,Sandra,Jackson,Sandra Jackson,1984-02-28,42,F,user49@example.com,+19342242121,6853 Pine Ave,Miami,FL,25096,affluent,low,verified,online,2018-07-01,96,true
+4aecb2e24d03af822007c893a0cc72b3,CUST00050,Sandra,Jackson,Sandra Jackson,1960-07-28,65,F,user50@example.com,+14250402001,6494 Pine Ave,Charlotte,NC,54500,mass,medium,verified,branch,2025-12-12,6,true
+0b2251d91988171513cd3d08937ffabf,CUST00051,Elizabeth,Davis,Elizabeth Davis,1987-04-25,39,F,user51@example.com,+12628973138,3242 Cedar Ave,Chicago,IL,88957,mass,low,verified,referral,2025-09-12,9,true
+44fe31e0035017ffdc71df74cc2facd7,CUST00052,Liam,Lee,Liam Lee,1992-08-22,33,X,user52@example.com,+17683136097,5189 Cedar Ave,Detroit,MI,67640,mass,medium,pending,mobile,2025-10-25,7,true
+a71c7cd51a686f25867bb7a7dd834332,CUST00053,Arjun,Johnson,Arjun Johnson,1977-09-03,48,F,user53@example.com,+17878683220,4713 Maple Ave,Columbus,OH,94497,mass,high,failed,referral,2022-10-02,44,true
+90513265bbf4657e8da016c2d350d478,CUST00054,Liam,Lee,Liam Lee,2002-01-15,24,M,user54@example.com,+17675914239,7802 Lake Ave,San Francisco,CA,29773,mass,medium,verified,mobile,2025-10-18,7,true
+cb1c8c58d56fcbccb94905bc6b4fcc0b,CUST00055,Arjun,Taylor,Arjun Taylor,1966-01-08,60,X,user55@example.com,+14619094295,5972 Pine Ave,Seattle,WA,47079,affluent,medium,verified,branch,2019-09-21,81,true
+468ccf21c7b191d39a58ca11d47f7e25,CUST00056,Thomas,White,Thomas White,1961-09-22,64,X,user56@example.com,+15750707607,5471 Maple Ave,Denver,CO,86380,private,low,verified,mobile,2023-02-11,40,true
+72160de8e35040463bf57e3ad2f2b4b2,CUST00057,Nancy,Clark,Nancy Clark,2000-02-10,26,M,user57@example.com,+19173095319,8634 Maple Ave,Dallas,TX,94675,private,medium,failed,mobile,2024-03-20,27,true
+29c6a64455fe7bf0263db28ede4e828d,CUST00058,Mei,Miller,Mei Miller,1966-04-11,60,M,user58@example.com,+16294866888,2548 Maple Ave,Phoenix,AZ,48770,mass,high,failed,branch,2018-06-10,97,true
+7cc42f437160535fd647018a77860a06,CUST00059,Emma,Sanchez,Emma Sanchez,1993-07-05,32,M,user59@example.com,+15097457395,725 Hill Ave,Austin,TX,57749,private,low,pending,mobile,2023-10-05,32,true
+4140ec40c36d5b72aa4f8c9b497eff5e,CUST00060,Richard,Lopez,Richard Lopez,1970-05-26,56,X,user60@example.com,+16228136712,7574 Pine Ave,Boston,MA,60052,affluent,high,pending,online,2025-04-18,13,true
+036f70d80f469e9420656dfbf99e5d0f,CUST00061,Lisa,Moore,Lisa Moore,1971-01-21,55,F,user61@example.com,+19350411227,8462 Maple Ave,New York,NY,47363,mass,low,verified,referral,2021-10-05,57,true
+378a4030f4bb6a0d15a9c4c473d91ad9,CUST00062,Matthew,Chen,Matthew Chen,1982-02-08,44,F,user62@example.com,+13781968664,6505 Lake Ave,Philadelphia,PA,59015,mass,medium,verified,mobile,2026-03-27,2,true
+b098ecee55a9a236cee4a7f58b753502,CUST00063,Elizabeth,Jones,Elizabeth Jones,1961-12-21,64,F,user63@example.com,+17527104922,7750 Cedar Ave,Atlanta,GA,71487,affluent,high,verified,branch,2021-01-11,65,true
+10ec77ecf9fa9299a90156019bb15bb2,CUST00064,Sandra,Brown,Sandra Brown,1964-09-24,61,M,user64@example.com,+13020657023,2006 Maple Ave,Miami,FL,41252,affluent,high,pending,branch,2018-05-07,98,true
+d160842c574102c4051e65bab8d0662d,CUST00065,Jessica,Thompson,Jessica Thompson,1989-01-21,37,M,user65@example.com,+13251003660,35 Lake Ave,Charlotte,NC,56244,mass,high,pending,online,2019-08-20,82,true
+f1651499f2fd51e37d444235ccd5c0d8,CUST00066,Diego,Moore,Diego Moore,1959-09-18,66,F,user66@example.com,+17971953309,7712 Maple Ave,Chicago,IL,93318,affluent,medium,verified,branch,2019-09-12,82,true
+476110c25533d0a44ced7a5737fd39d0,CUST00067,Olivia,White,Olivia White,1970-12-22,55,M,user67@example.com,+12572989855,5782 Lake Ave,Detroit,MI,54374,private,low,pending,referral,2023-02-12,40,true
+b9c6177697a6494ddc60815031cdc2c2,CUST00068,Robert,Sanchez,Robert Sanchez,2000-08-02,25,M,user68@example.com,+15804440746,5180 Pine Ave,Columbus,OH,77552,affluent,high,pending,mobile,2020-03-03,76,true
+489b28f49a2da62b33d58b011b90383a,CUST00069,Nancy,Rodriguez,Nancy Rodriguez,1973-06-28,52,F,user69@example.com,+15433149532,7169 Hill Ave,San Francisco,CA,67637,affluent,medium,verified,referral,2018-11-07,92,true
+9ed4a47f623c6c58b39ad63fb904d5f1,CUST00070,Sandra,Williams,Sandra Williams,1988-05-26,38,F,user70@example.com,+18882484483,2966 Lake Ave,Seattle,WA,48504,mass,low,verified,mobile,2025-06-26,11,true
+f1b811c858ef19125facc2ebff770f38,CUST00071,Arjun,Lopez,Arjun Lopez,1993-12-14,32,F,user71@example.com,+16476881314,5786 Lake Ave,Denver,CO,67008,mass,low,verified,referral,2022-05-15,49,true
+d807fc0b7aa02b423f5e16e7b75110b6,CUST00072,Elizabeth,Patel,Elizabeth Patel,2002-11-06,23,X,user72@example.com,+19207336807,7189 Maple Ave,Dallas,TX,26545,mass,low,verified,mobile,2023-09-26,32,true
+fce11662d57024bf20a9cb36c5e7a4e5,CUST00073,Lisa,Lopez,Lisa Lopez,1993-03-22,33,F,user73@example.com,+15277422858,9413 Cedar Ave,Phoenix,AZ,79397,mass,medium,verified,mobile,2024-10-02,20,true
+7c771bd5483579133511d58534f4a079,CUST00074,Fatima,Brown,Fatima Brown,2002-03-16,24,M,user74@example.com,+15328447109,7321 Cedar Ave,Austin,TX,90199,mass,medium,verified,branch,2021-02-01,65,true
+d023f559d86c307a80557f972385da17,CUST00075,Daniel,Perez,Daniel Perez,1966-12-15,59,M,user75@example.com,+15047453184,9021 Lake Ave,Boston,MA,48058,mass,low,verified,mobile,2020-02-15,76,true
+8d2025efe3d4329ff7648702129a4ea1,CUST00076,Mary,Lopez,Mary Lopez,1967-03-08,59,X,user76@example.com,+14457912746,7667 Lake Ave,New York,NY,27009,affluent,low,verified,mobile,2026-04-04,2,true
+b5fb9cd23aef269107fc1f0fdd0795ad,CUST00077,Liam,Williams,Liam Williams,1985-09-14,40,M,user77@example.com,+16176339146,1225 Hill Ave,Philadelphia,PA,71057,private,high,verified,online,2024-12-24,17,true
+6abea273c344fa02bb610f4a1ec3f44c,CUST00078,Patricia,Clark,Patricia Clark,2004-03-14,22,F,user78@example.com,+14225231724,4992 Cedar Ave,Atlanta,GA,31229,mass,low,verified,mobile,2026-03-09,3,true
+85e724542e0a7105c2740b0d0ed8ec7f,CUST00079,Karen,Martin,Karen Martin,1995-09-09,30,X,user79@example.com,+16696239235,2772 Lake Ave,Miami,FL,86106,mass,low,failed,mobile,2019-05-07,86,true
+b35659534348bf2a81dc03ec86967da1,CUST00080,Susan,Harris,Susan Harris,1957-11-25,68,X,user80@example.com,+18084193901,506 Hill Ave,Charlotte,NC,92203,affluent,medium,verified,referral,2018-01-03,102,true
+2fb1ef2c8371456098b2c731c3e4320d,CUST00081,William,Anderson,William Anderson,1974-08-03,51,F,user81@example.com,+14079842771,3352 Pine Ave,Chicago,IL,89516,mass,medium,verified,mobile,2021-11-13,55,true
+d825a02d3a79d81296098a6fa53cb97b,CUST00082,Jessica,Anderson,Jessica Anderson,1978-09-18,47,F,user82@example.com,+13148782098,4071 Cedar Ave,Detroit,MI,22689,mass,medium,pending,referral,2024-03-25,26,true
+33a1e6e3b2f4624ada0ba0a45857b63a,CUST00083,William,Thomas,William Thomas,1975-10-24,50,X,user83@example.com,+14004955678,5065 Hill Ave,Columbus,OH,13037,mass,medium,failed,referral,2021-03-27,63,true
+bd5b126935d7d36e28304428147fa8d2,CUST00084,Noah,Nguyen,Noah Nguyen,1977-01-02,49,F,user84@example.com,+17522247263,143 Maple Ave,San Francisco,CA,66482,mass,medium,verified,referral,2021-04-19,62,true
+f22dc0b7b3b5f5454bf323a7562869b9,CUST00085,Fatima,Martinez,Fatima Martinez,1958-10-18,67,F,user85@example.com,+17954322854,7388 Lake Ave,Seattle,WA,46663,affluent,high,verified,online,2023-01-13,41,true
+3a83a3889d769f6106d979e754949bc4,CUST00086,Richard,Martin,Richard Martin,1976-09-12,49,X,user86@example.com,+18018911690,669 Maple Ave,Denver,CO,15100,mass,medium,pending,referral,2019-07-12,84,true
+b499b576fb9356a1151e294f89e41420,CUST00087,Betty,Martin,Betty Martin,1963-06-20,63,M,user87@example.com,+14550027973,8321 Lake Ave,Dallas,TX,79774,affluent,high,verified,referral,2020-10-17,68,true
+d1ef646fe88a2107b5ac2b71a7ccf98a,CUST00088,Mary,Martin,Mary Martin,1998-02-14,28,F,user88@example.com,+17435411819,9487 Lake Ave,Phoenix,AZ,39824,private,low,failed,referral,2018-06-11,97,true
+964da7f9485a85771df1c97410eedcd4,CUST00089,Elizabeth,Clark,Elizabeth Clark,2001-10-25,24,M,user89@example.com,+16430561607,1810 Cedar Ave,Austin,TX,12482,affluent,medium,pending,online,2020-09-21,69,true
+1afea9297d81457e968d3ef832165cfe,CUST00090,Wei,Patel,Wei Patel,1981-09-25,44,F,user90@example.com,+15031281545,8508 Cedar Ave,Boston,MA,83516,mass,medium,failed,referral,2024-12-07,18,true
+d29fae25c71e2ea2c5ef9288f75e0047,CUST00091,Thomas,Martin,Thomas Martin,1989-06-18,37,F,user91@example.com,+17120735605,4048 Pine Ave,New York,NY,83149,mass,low,verified,mobile,2023-03-15,39,true
+31599bc81c581917e45520d9cbd7dd3a,CUST00092,Sarah,Martinez,Sarah Martinez,1986-06-16,40,F,user92@example.com,+18758031393,8909 Hill Ave,Philadelphia,PA,61712,mass,low,verified,branch,2021-12-23,54,true
+55b72d66e6a9756704e909bc4bada007,CUST00093,Wei,Miller,Wei Miller,1977-08-21,48,M,user93@example.com,+19850992795,4452 Lake Ave,Atlanta,GA,45601,mass,low,failed,online,2022-12-03,42,true
+6a5ad7dae16c88a779315316986bc355,CUST00094,Michael,Wilson,Michael Wilson,1988-04-21,38,M,user94@example.com,+15081029401,1657 Cedar Ave,Miami,FL,10679,affluent,low,pending,referral,2021-01-22,65,true
+fc824ff6538c54d83e95103d48b7ef2b,CUST00095,Patricia,Chen,Patricia Chen,2003-05-11,23,F,user95@example.com,+19096569009,3814 Lake Ave,Charlotte,NC,14888,mass,medium,verified,branch,2025-11-07,7,true
+665cc549d564755bf6a5e878d6e610b3,CUST00096,Liam,Martin,Liam Martin,2002-05-02,24,F,user96@example.com,+13438994940,7454 Lake Ave,Chicago,IL,78723,affluent,low,failed,referral,2024-08-06,22,false
+229839d184d9a7e625ba74dd103e54f6,CUST00097,Thomas,Thompson,Thomas Thompson,1962-06-06,64,M,user97@example.com,+16355458444,5533 Pine Ave,Detroit,MI,84420,private,low,verified,referral,2022-04-26,50,true
+3ebb861460ab32cb07f1385159ec5125,CUST00098,David,Thomas,David Thomas,1960-07-22,65,M,user98@example.com,+16019339446,121 Pine Ave,Columbus,OH,60275,mass,medium,verified,mobile,2024-09-11,21,true
+6035a0dfa7d3b9ffa3d3dba0f7ab4a32,CUST00099,Jessica,Johnson,Jessica Johnson,1991-01-09,35,F,user99@example.com,+13998856257,2626 Hill Ave,San Francisco,CA,99925,affluent,medium,verified,mobile,2022-10-24,44,true
+d69bbc59fbe9e77d800cfb4fb7f6d33d,CUST00100,Noah,Lopez,Noah Lopez,1969-03-16,57,F,user100@example.com,+19309779767,7724 Lake Ave,Seattle,WA,97044,mass,low,failed,branch,2023-10-08,32,true
+cfdb8106db73839f66641206522287fd,CUST00101,Fatima,Nguyen,Fatima Nguyen,1959-10-04,66,X,user101@example.com,+17163224049,8802 Cedar Ave,Denver,CO,31566,mass,high,pending,branch,2025-12-07,6,true
+32f22dfd0cbcc275ddcdbbb2ba531141,CUST00102,Patricia,Anderson,Patricia Anderson,1986-02-17,40,M,user102@example.com,+14204382691,7494 Lake Ave,Dallas,TX,17567,affluent,medium,verified,branch,2021-12-19,54,true
+290182ffd518b3590f864ef5939e7769,CUST00103,Robert,Wilson,Robert Wilson,1955-12-07,70,M,user103@example.com,+15008130163,8876 Maple Ave,Phoenix,AZ,19046,affluent,low,verified,referral,2024-05-27,24,true
+3cdfa8f45a19f14dbae51cae6d4e0058,CUST00104,Lisa,Nguyen,Lisa Nguyen,1996-12-21,29,F,user104@example.com,+18221419608,6194 Hill Ave,Austin,TX,20518,private,high,verified,mobile,2020-03-25,75,true
+7597f17140468940fcc6e8769ead3cda,CUST00105,Joseph,Clark,Joseph Clark,1980-09-05,45,F,user105@example.com,+15247765887,4898 Hill Ave,Boston,MA,98276,private,high,pending,referral,2019-03-18,88,true
+c977e89701fbd07f74f6332e0c049e92,CUST00106,Linda,Johnson,Linda Johnson,1977-03-09,49,F,user106@example.com,+18936042338,266 Cedar Ave,New York,NY,37011,mass,low,failed,branch,2021-04-15,62,true
+db39c9bbf19afb785f35d9ca72aa398e,CUST00107,Betty,Anderson,Betty Anderson,2000-01-08,26,M,user107@example.com,+14318250726,934 Cedar Ave,Philadelphia,PA,76046,mass,low,failed,mobile,2025-10-22,7,true
+a6289aadc9f920a7244f55df05baefbf,CUST00108,Karen,Rodriguez,Karen Rodriguez,1964-11-17,61,F,user108@example.com,+18686053389,9703 Cedar Ave,Atlanta,GA,92050,private,medium,failed,referral,2023-04-10,38,true
+1040c237c99e1223a9de4b17a396be55,CUST00109,Mark,Wilson,Mark Wilson,1997-07-26,28,M,user109@example.com,+13288011277,3022 Lake Ave,Miami,FL,72065,mass,low,verified,online,2018-06-21,97,true
+fafa188985902e0e07433af18f270f7d,CUST00110,Anthony,Davis,Anthony Davis,1981-07-18,44,M,user110@example.com,+12873324617,1305 Hill Ave,Charlotte,NC,58637,mass,high,verified,branch,2025-01-18,16,true
+bd6f7f6dd602cedf22ddf37541cd7b42,CUST00111,Richard,Sanchez,Richard Sanchez,1993-10-02,32,X,user111@example.com,+19405834595,9166 Cedar Ave,Chicago,IL,72835,mass,medium,verified,branch,2022-07-22,47,true
+9c0b98b2810b7d1f658b26907602bbbc,CUST00112,Jessica,Thompson,Jessica Thompson,1962-12-25,63,X,user112@example.com,+15022663059,6508 Cedar Ave,Detroit,MI,82362,mass,medium,pending,referral,2021-04-24,62,true
+03d6ec0eedd3ef1a27e02fd32ce2b170,CUST00113,Priya,Brown,Priya Brown,1971-06-17,55,F,user113@example.com,+19566138792,5256 Cedar Ave,Columbus,OH,58589,mass,medium,verified,online,2026-01-04,5,true
+b9a808e7dd0262d63f6d98a0022fd4cb,CUST00114,Chris,Jones,Chris Jones,1990-10-19,35,M,user114@example.com,+13416760621,6233 Lake Ave,San Francisco,CA,42208,affluent,high,verified,mobile,2020-01-09,78,true
+79d6ac7c693c91f7b7a6134c9cae761e,CUST00115,Matthew,Garcia,Matthew Garcia,2002-08-15,23,M,user115@example.com,+19388690346,8010 Cedar Ave,Seattle,WA,81058,private,low,failed,branch,2025-12-21,5,true
+a6110cf13a0c258698df64a146f6d263,CUST00116,Joseph,Williams,Joseph Williams,2003-01-14,23,M,user116@example.com,+12039262289,8295 Hill Ave,Denver,CO,58916,mass,high,failed,referral,2019-11-02,80,true
+493ba41468c11404b4886f650ba04946,CUST00117,Sofia,White,Sofia White,1989-09-14,36,M,user117@example.com,+18595944927,4707 Maple Ave,Dallas,TX,75826,private,medium,verified,branch,2025-01-01,17,false
+dba35b6513f54765e275333c5b00db19,CUST00118,Matthew,Rodriguez,Matthew Rodriguez,1970-04-20,56,F,user118@example.com,+12339385087,6662 Hill Ave,Phoenix,AZ,84055,mass,low,verified,branch,2019-09-05,82,true
+6bdc06a277d7e9b63c4065eafe97a57d,CUST00119,James,Thompson,James Thompson,1979-07-18,46,M,user119@example.com,+12355134188,7119 Pine Ave,Austin,TX,84167,mass,high,verified,online,2018-02-13,101,true
+5852590adf5646f882e444540359957c,CUST00120,Sarah,Nguyen,Sarah Nguyen,1985-05-02,41,X,user120@example.com,+18715223735,549 Cedar Ave,Boston,MA,51220,mass,low,failed,online,2021-12-19,54,true
+42c9db3bec6a12a4b6deebe2cd03a06a,CUST00121,Anthony,Perez,Anthony Perez,1965-10-08,60,X,user121@example.com,+13424768819,2302 Maple Ave,New York,NY,75639,private,medium,verified,branch,2024-02-10,28,true
+7d8a77f624664ae6e8500b45aaf10da3,CUST00122,Noah,Gonzalez,Noah Gonzalez,1959-06-20,67,M,user122@example.com,+16422208543,4488 Hill Ave,Philadelphia,PA,74304,mass,medium,failed,referral,2024-04-27,25,true
+ccd67904f44662aa25c3ea26231b1931,CUST00123,Emma,Martinez,Emma Martinez,1992-11-13,33,M,user123@example.com,+15062777850,1354 Pine Ave,Atlanta,GA,30214,affluent,low,pending,mobile,2024-03-22,27,true
+3a64f44a8e2ba250a7249c7b47fa7681,CUST00124,Sarah,Brown,Sarah Brown,1955-05-15,71,M,user124@example.com,+12374938761,7071 Hill Ave,Miami,FL,83005,affluent,high,pending,branch,2023-02-03,40,true
+d99365179da6147ba74936ffc022b548,CUST00125,Daniel,Patel,Daniel Patel,1990-02-20,36,F,user125@example.com,+12053002550,6789 Hill Ave,Charlotte,NC,21101,private,high,verified,online,2018-02-12,101,true
+88dfda5848495e428b1ae599e42e761e,CUST00126,John,Garcia,John Garcia,1972-05-09,54,F,user126@example.com,+13185247208,4921 Hill Ave,Chicago,IL,20082,mass,medium,verified,referral,2024-03-05,27,true
+9bf3068babb563bcc72474e2579e257c,CUST00127,Nancy,Clark,Nancy Clark,1963-05-01,63,X,user127@example.com,+17926582227,5409 Hill Ave,Detroit,MI,53874,affluent,high,verified,mobile,2021-08-04,59,true
+5a9f845521b5bdb6cb4ecf24bfbb1d4a,CUST00128,Betty,Hernandez,Betty Hernandez,1967-08-11,58,M,user128@example.com,+19451228658,8054 Lake Ave,Columbus,OH,41775,mass,medium,verified,referral,2023-10-23,32,true
+5bdfa9bb716fff11842ac8f8fc22950e,CUST00129,Fatima,Smith,Fatima Smith,1967-10-18,58,F,user129@example.com,+12900432998,4783 Maple Ave,San Francisco,CA,63627,private,medium,verified,mobile,2023-02-19,40,true
+e7f132c6d7580d8b6cde1699287243b3,CUST00130,John,Anderson,John Anderson,1964-12-14,61,X,user130@example.com,+18353264641,6576 Lake Ave,Seattle,WA,76402,private,medium,failed,branch,2021-05-22,61,true
+b5e275559f83384b2bb57ec4fa4ce033,CUST00131,Michael,Harris,Michael Harris,1989-10-21,36,M,user131@example.com,+19119344863,5826 Cedar Ave,Denver,CO,94803,affluent,low,failed,referral,2023-12-26,29,true
+60716b2c47317ef95b442d4e0ee70d67,CUST00132,Sofia,Moore,Sofia Moore,1955-02-09,71,X,user132@example.com,+19248463436,3631 Hill Ave,Dallas,TX,59036,affluent,medium,failed,online,2023-07-04,35,true
+2ee0fd82c586e174fb53b1822eac6d3b,CUST00133,Jennifer,Brown,Jennifer Brown,1961-05-14,65,M,user133@example.com,+13496060167,5630 Hill Ave,Phoenix,AZ,37114,affluent,medium,verified,referral,2023-01-16,41,true
+fdf655cd7fbf042c1036d7a6d89ae4eb,CUST00134,Robert,Sanchez,Robert Sanchez,1999-08-11,26,F,user134@example.com,+16391969611,5630 Maple Ave,Austin,TX,98754,mass,low,failed,online,2019-08-24,82,true
+b972442539b447a3c1f0b43b6fe80ca2,CUST00135,Betty,Lee,Betty Lee,1990-07-15,35,M,user135@example.com,+17095493035,7090 Hill Ave,Boston,MA,13826,private,high,verified,referral,2026-03-11,3,true
+4bd50a60743f95b7d0415075cda25e02,CUST00136,John,Jackson,John Jackson,2000-04-07,26,F,user136@example.com,+19728803765,8806 Cedar Ave,New York,NY,57945,mass,low,pending,branch,2024-07-01,23,true
+96226311a07825cd6bb35a49e31edafd,CUST00137,Anthony,Martin,Anthony Martin,1986-09-21,39,F,user137@example.com,+14521166052,5710 Pine Ave,Philadelphia,PA,70012,affluent,low,verified,branch,2022-11-28,43,true
+69b15a8dd581c237caacdd60bc3643e3,CUST00138,Elizabeth,Taylor,Elizabeth Taylor,1970-05-04,56,F,user138@example.com,+18091290571,2268 Lake Ave,Atlanta,GA,60293,affluent,low,pending,online,2020-06-04,73,true
+4181f4c0ca605cc31920038af2c39561,CUST00139,Arjun,Martin,Arjun Martin,1973-03-06,53,F,user139@example.com,+15717389692,167 Hill Ave,Miami,FL,27895,mass,medium,failed,referral,2026-03-16,2,true
+991096f8b484045103e74e53250a380a,CUST00140,William,Williams,William Williams,1981-12-27,44,X,user140@example.com,+16427513008,3623 Pine Ave,Charlotte,NC,14285,mass,low,failed,mobile,2024-11-16,19,true
+bce2f2172fba1d53f12cb507063a747f,CUST00141,Liam,Brown,Liam Brown,2002-08-18,23,M,user141@example.com,+19624052403,6020 Lake Ave,Chicago,IL,15453,private,medium,failed,online,2020-08-19,70,true
+0d09760a6a2b9617f4690b463f81ab66,CUST00142,Robert,Anderson,Robert Anderson,1996-04-10,30,M,user142@example.com,+17792093995,1435 Hill Ave,Detroit,MI,25386,mass,low,failed,mobile,2024-02-24,27,true
+f6ad8db3722d7685d70c2d8868269e29,CUST00143,Patricia,Jackson,Patricia Jackson,1963-04-27,63,M,user143@example.com,+14286128610,9788 Lake Ave,Columbus,OH,32069,mass,medium,verified,mobile,2024-03-20,27,true
+952a753daf9c9178c4e22e2fa2eeb218,CUST00144,David,Thompson,David Thompson,1963-07-02,62,M,user144@example.com,+13072355594,5287 Cedar Ave,San Francisco,CA,98635,affluent,medium,verified,mobile,2026-04-23,1,true
+0658ddfe4b79cbe3bdadf5e861be24e3,CUST00145,Jennifer,Gonzalez,Jennifer Gonzalez,1959-11-26,66,X,user145@example.com,+15220376717,6056 Hill Ave,Seattle,WA,73968,mass,high,verified,branch,2024-07-15,23,true
+6fb045d7f6ee1818edc67c34e3035462,CUST00146,Omar,Gonzalez,Omar Gonzalez,1999-06-28,26,M,user146@example.com,+16158080605,3480 Hill Ave,Denver,CO,45197,mass,medium,verified,online,2025-11-22,6,true
+98265ccddd3b0332b6c353649e445ea3,CUST00147,Priya,Smith,Priya Smith,2003-01-02,23,F,user147@example.com,+12678534043,7489 Maple Ave,Dallas,TX,66072,mass,low,verified,online,2025-06-22,11,true
+36a582d1a3a4e00e00ab9c4467d9ce2a,CUST00148,William,Johnson,William Johnson,1978-05-03,48,F,user148@example.com,+14686949912,3846 Hill Ave,Phoenix,AZ,95915,mass,low,verified,online,2022-02-21,52,true
+131abad46993a5888dc6f97436f2dc50,CUST00149,James,Smith,James Smith,1992-04-17,34,M,user149@example.com,+15509456565,6929 Cedar Ave,Austin,TX,72613,mass,low,pending,branch,2025-02-05,16,true
+a6aa04be6db172a5e36bcca06b189ddb,CUST00150,David,Lee,David Lee,1978-05-05,48,M,user150@example.com,+16588792911,9238 Maple Ave,Boston,MA,89995,private,low,pending,mobile,2019-02-11,89,true
+ac0974017f01d9224b7f18b6af791949,CUST00151,Susan,Williams,Susan Williams,1964-07-20,61,F,user151@example.com,+16896319137,2027 Lake Ave,New York,NY,60335,mass,medium,verified,online,2021-11-24,55,true
+d2cfb42d5f648d7bc4b53aad4fc2e730,CUST00152,Noah,Martinez,Noah Martinez,1960-04-18,66,F,user152@example.com,+19936636137,4952 Cedar Ave,Philadelphia,PA,77862,affluent,high,verified,referral,2021-05-21,61,true
+eaac25f2b113d91d8e4a21fec730eeaf,CUST00153,Mei,Lee,Mei Lee,1970-08-13,55,X,user153@example.com,+16599961534,207 Pine Ave,Atlanta,GA,51480,mass,medium,failed,referral,2022-11-02,43,true
+0517c0d2020c8e0931705b5357f7dca3,CUST00154,Olivia,Williams,Olivia Williams,1966-08-25,59,F,user154@example.com,+13126077199,662 Maple Ave,Miami,FL,62163,affluent,medium,failed,referral,2023-09-22,33,true
+26316fea6544e93e4c8be256d01e09ab,CUST00155,Elizabeth,Rodriguez,Elizabeth Rodriguez,1960-11-18,65,F,user155@example.com,+13331039957,8387 Cedar Ave,Charlotte,NC,30365,affluent,medium,pending,branch,2024-12-13,18,true
+083baecdb45840f367d4b21085fe6063,CUST00156,Sandra,Brown,Sandra Brown,2001-04-02,25,F,user156@example.com,+18924761996,911 Pine Ave,Chicago,IL,97304,private,low,verified,branch,2022-12-14,42,true
+e1ca13a8f79ee926c13a40c85bef2910,CUST00157,Thomas,Garcia,Thomas Garcia,1965-08-12,60,M,user157@example.com,+16840130111,4413 Maple Ave,Detroit,MI,13847,mass,medium,verified,branch,2020-12-01,67,true
+65802a75070f7bfa3fbc53ba72567c92,CUST00158,Lisa,Johnson,Lisa Johnson,1995-02-16,31,F,user158@example.com,+19985889456,2744 Pine Ave,Columbus,OH,30618,mass,low,failed,branch,2022-12-19,42,true
+df903adf7c5f7ad8ae5ee36eb894e2fe,CUST00159,Jessica,Johnson,Jessica Johnson,1955-01-28,71,F,user159@example.com,+13563267151,2468 Cedar Ave,San Francisco,CA,14635,affluent,medium,verified,mobile,2021-12-17,54,true
+6108578add0d2415de1dc3d601d8c2b3,CUST00160,Lisa,Brown,Lisa Brown,1975-05-27,51,X,user160@example.com,+19186879215,872 Cedar Ave,Seattle,WA,39253,affluent,low,pending,branch,2021-07-24,59,true
+67c9225b271616551285f1b331642a68,CUST00161,James,Lopez,James Lopez,1974-06-03,52,M,user161@example.com,+17547358675,4989 Lake Ave,Denver,CO,41795,affluent,medium,failed,referral,2025-05-25,12,true
+571fdd9a3915be838c141c7ac895e15b,CUST00162,Mark,Smith,Mark Smith,2003-04-05,23,M,user162@example.com,+14325918921,167 Pine Ave,Dallas,TX,10191,private,medium,verified,branch,2021-12-18,54,false
+a816ff32277eb3d29f38a60fafb45805,CUST00163,Elizabeth,Thompson,Elizabeth Thompson,1981-08-02,44,M,user163@example.com,+12399546384,3802 Lake Ave,Phoenix,AZ,64140,private,medium,pending,branch,2021-09-08,57,true
+9ea1a1af8561a39bbff9f2044c142e0e,CUST00164,Patricia,Wilson,Patricia Wilson,1995-07-03,30,M,user164@example.com,+13016926858,4286 Pine Ave,Austin,TX,61505,private,medium,verified,referral,2019-09-05,82,true
+697ed65f66b5ecd55110dedac3602bce,CUST00165,Michael,Jones,Michael Jones,1967-03-25,59,F,user165@example.com,+12705985174,7645 Pine Ave,Boston,MA,63282,mass,high,verified,online,2022-04-03,51,true
+7473d15c4ec86c363055a8c5430282e9,CUST00166,Karen,Clark,Karen Clark,1971-02-03,55,X,user166@example.com,+12173215225,5380 Cedar Ave,New York,NY,21955,private,low,verified,referral,2025-05-15,13,true
+8842dd97a846e654119529202cc2bb40,CUST00167,Mary,Gonzalez,Mary Gonzalez,1974-05-27,52,F,user167@example.com,+18682770498,9023 Cedar Ave,Philadelphia,PA,22415,affluent,low,verified,branch,2026-01-22,4,true
+1e3082ddfdb59aabc017fb74555302ae,CUST00168,Betty,Lopez,Betty Lopez,2004-04-05,22,F,user168@example.com,+18796028962,4250 Maple Ave,Atlanta,GA,12857,mass,low,pending,online,2018-01-27,101,true
+889535c54cf21972590914e67e773cee,CUST00169,Liam,Wilson,Liam Wilson,1957-08-02,68,F,user169@example.com,+14130846652,6280 Hill Ave,Miami,FL,32650,mass,low,verified,mobile,2019-06-04,85,true
+ef7c5c2f9430b6339490a1685736af24,CUST00170,Chris,Thomas,Chris Thomas,1957-10-20,68,F,user170@example.com,+14057422183,1447 Pine Ave,Charlotte,NC,60202,mass,medium,verified,online,2022-08-05,46,true
+300e7fb1102b512edf9f2179763966a5,CUST00171,Mei,Lopez,Mei Lopez,2000-06-16,26,X,user171@example.com,+14157762617,6373 Pine Ave,Chicago,IL,33568,mass,medium,failed,online,2026-01-13,4,true
+a08498dfbd13f2a057b56f4714ec7598,CUST00172,Joseph,Garcia,Joseph Garcia,1985-09-12,40,F,user172@example.com,+17359505232,3961 Pine Ave,Detroit,MI,79951,private,low,verified,referral,2018-05-02,98,true
+9f146fe925d37f44f435c44a9d6e16e4,CUST00173,Matthew,Chen,Matthew Chen,1970-10-11,55,X,user173@example.com,+16416113572,5771 Lake Ave,Columbus,OH,83873,mass,high,verified,referral,2023-03-06,39,true
+113dc153f2ea65e4d46a6f6e0d246d04,CUST00174,Noah,Davis,Noah Davis,1986-01-03,40,F,user174@example.com,+14261079164,21 Pine Ave,San Francisco,CA,90495,mass,low,verified,online,2026-05-06,1,true
+9d5abab82fc947aec453c82efb3ade30,CUST00175,Linda,Patel,Linda Patel,1964-10-23,61,X,user175@example.com,+15696547227,1198 Pine Ave,Seattle,WA,96787,affluent,high,verified,mobile,2023-01-01,41,true
+80b33ed0a085a55a78a029ac5c08bcdd,CUST00176,Mei,Lee,Mei Lee,1965-12-14,60,M,user176@example.com,+17043162058,9217 Lake Ave,Denver,CO,56769,mass,high,verified,referral,2022-06-05,48,true
+a18c12d9a606a778ebcc7c55db437f81,CUST00177,Liam,Gonzalez,Liam Gonzalez,1973-03-06,53,X,user177@example.com,+12139082827,9879 Pine Ave,Dallas,TX,90134,mass,high,verified,referral,2022-12-23,42,true
+831c80a92f08ad0468c2a2d3ebb8f4cf,CUST00178,William,Lee,William Lee,1959-04-12,67,F,user178@example.com,+19823977872,5510 Hill Ave,Phoenix,AZ,11493,mass,low,verified,branch,2020-06-24,72,true
+3ada1e7a30b076538d7752959b528e15,CUST00179,Arjun,White,Arjun White,1961-12-01,64,F,user179@example.com,+16162260671,6793 Hill Ave,Austin,TX,59638,mass,high,pending,branch,2023-05-26,37,false
+f624eb3ded5f890dc4454b66c192ab04,CUST00180,John,Sanchez,John Sanchez,2003-11-08,22,F,user180@example.com,+13266622851,5231 Pine Ave,Boston,MA,23726,mass,medium,verified,referral,2025-10-21,7,true
+785d5f1a2b31c19424d8258ce340d31e,CUST00181,Emma,Nguyen,Emma Nguyen,1990-02-11,36,F,user181@example.com,+15025824435,7076 Cedar Ave,New York,NY,89602,affluent,low,verified,branch,2020-12-03,67,true
+e2b1b688960471b16b1fe8a87d64435e,CUST00182,Omar,Rodriguez,Omar Rodriguez,1981-12-18,44,M,user182@example.com,+13277326067,1581 Maple Ave,Philadelphia,PA,61498,affluent,high,pending,online,2023-04-07,38,true
+02c1913d67dfc0e29b001c21bd7f5cf8,CUST00183,Noah,Thomas,Noah Thomas,1982-02-10,44,M,user183@example.com,+12416555576,3400 Cedar Ave,Atlanta,GA,93648,mass,low,pending,branch,2018-06-01,97,true
+917bf39eecec70b6b0db693a4d4266bd,CUST00184,Omar,Gonzalez,Omar Gonzalez,1986-11-09,39,M,user184@example.com,+17888488302,6259 Pine Ave,Miami,FL,34455,affluent,low,verified,referral,2022-07-16,47,true
+214e3cea98175d6cacc791be1f5a706b,CUST00185,Michael,Williams,Michael Williams,1972-10-02,53,M,user185@example.com,+19766074642,6792 Lake Ave,Charlotte,NC,39820,affluent,low,pending,referral,2025-05-08,13,true
+10724c8973b098ae33b0b390e86140bd,CUST00186,Betty,Nguyen,Betty Nguyen,1991-04-16,35,F,user186@example.com,+18451476677,8477 Lake Ave,Chicago,IL,98805,affluent,low,verified,referral,2025-10-10,8,true
+3ec41a244f2ac8fde217eca6dd5d31c0,CUST00187,Sandra,Miller,Sandra Miller,1967-03-02,59,M,user187@example.com,+19877434396,4235 Pine Ave,Detroit,MI,18783,mass,medium,failed,referral,2020-03-07,76,true
+2cade834ced937feaed85906eb0c8e67,CUST00188,Emma,Jackson,Emma Jackson,1988-08-28,37,X,user188@example.com,+15357314353,1853 Hill Ave,Columbus,OH,29613,mass,high,failed,branch,2026-01-20,4,false
+7752854874e1d3ade073a3282ad4d128,CUST00189,Matthew,Nguyen,Matthew Nguyen,1961-05-28,65,F,user189@example.com,+13134458188,7965 Lake Ave,San Francisco,CA,89817,affluent,low,verified,mobile,2019-10-25,80,true
+eadb23fe8c6fd0416db6b6073f449deb,CUST00190,Betty,Nguyen,Betty Nguyen,1993-11-23,32,M,user190@example.com,+14965734008,817 Hill Ave,Seattle,WA,45203,mass,low,verified,mobile,2024-03-20,27,true
+02dd4149c27b4eee03cb8b78dce54773,CUST00191,Joseph,Jones,Joseph Jones,1986-12-22,39,M,user191@example.com,+18198112886,5267 Pine Ave,Denver,CO,64627,affluent,low,verified,referral,2022-05-27,49,true
+3a66bc0df269a4e7016f1fdc4b5c63eb,CUST00192,Patricia,Taylor,Patricia Taylor,1986-09-28,39,M,user192@example.com,+12281822724,8313 Hill Ave,Dallas,TX,27779,affluent,high,verified,online,2021-07-24,59,true
+03dc85abc618a1b2faecd5118b21dd6a,CUST00193,Lisa,Thompson,Lisa Thompson,1958-04-02,68,M,user193@example.com,+13176724393,7615 Lake Ave,Phoenix,AZ,62028,private,low,verified,online,2021-04-27,62,true
+73f189647f6dfbe6c4b28c08977fcae3,CUST00194,Fatima,Lopez,Fatima Lopez,1983-03-28,43,M,user194@example.com,+16997252926,4247 Maple Ave,Austin,TX,47364,mass,medium,verified,online,2023-08-20,34,true
+2097486627e8d65731d975dca5cc1926,CUST00195,Mark,Taylor,Mark Taylor,1969-11-07,56,F,user195@example.com,+14930025537,7777 Cedar Ave,Boston,MA,94852,mass,high,verified,online,2021-04-21,62,true
+49b55931c20ca66d2fbc223b8f11bfeb,CUST00196,Sandra,Nguyen,Sandra Nguyen,1974-12-23,51,F,user196@example.com,+15657534761,7530 Pine Ave,New York,NY,38601,affluent,medium,failed,referral,2022-10-26,44,true
+45edb1b32d84b8446fd528b2826d798b,CUST00197,Noah,Martinez,Noah Martinez,1997-06-18,29,M,user197@example.com,+14939532043,7902 Maple Ave,Philadelphia,PA,54077,mass,medium,verified,mobile,2019-01-17,90,true
+566e66dd7eae673658211e0fa420944e,CUST00198,Noah,Gonzalez,Noah Gonzalez,1988-04-02,38,M,user198@example.com,+14923823693,427 Hill Ave,Atlanta,GA,48745,mass,medium,pending,referral,2022-04-05,50,true
+6d3875b8f1ef64762eb41ceb304a7c5c,CUST00199,Joseph,Perez,Joseph Perez,1991-04-11,35,X,user199@example.com,+19036503285,7804 Pine Ave,Miami,FL,76494,mass,low,failed,online,2018-10-23,92,true
+dccea3db63ce5bf98c8258aa2dde7a76,CUST00200,Fatima,Harris,Fatima Harris,1963-12-09,62,M,user200@example.com,+15863714615,1473 Cedar Ave,Charlotte,NC,56567,mass,medium,pending,mobile,2022-02-16,52,true
+366a3d5e8e110e00d01257ca6d50b41e,CUST00201,Patricia,Patel,Patricia Patel,1973-08-28,52,X,user201@example.com,+18787393098,1176 Hill Ave,Chicago,IL,35499,affluent,low,pending,mobile,2023-05-19,37,true
+84ad5ee06848177d516202babf95e460,CUST00202,Liam,Nguyen,Liam Nguyen,1964-03-07,62,F,user202@example.com,+12615143045,2964 Maple Ave,Detroit,MI,73908,mass,low,verified,branch,2024-01-28,28,true
+4f5004100d5136f6a4c5a6b5d69270e2,CUST00203,Mei,Sanchez,Mei Sanchez,1968-03-19,58,F,user203@example.com,+16850761658,7115 Hill Ave,Columbus,OH,62873,affluent,medium,pending,branch,2018-08-09,95,true
+cab6afcacf9c0615e934eeed76cb4f22,CUST00204,Sofia,Miller,Sofia Miller,2001-06-01,25,F,user204@example.com,+14906611156,4086 Cedar Ave,San Francisco,CA,55134,mass,low,verified,referral,2018-09-07,94,true
+d2a85a3f2b084e8fd4cd83e30ba4403f,CUST00205,Priya,White,Priya White,1959-01-10,67,X,user205@example.com,+18856356583,5545 Hill Ave,Seattle,WA,27536,mass,medium,verified,online,2026-03-17,2,true
+37435128354ed73f302aa253d73a3b5a,CUST00206,Susan,White,Susan White,1969-04-24,57,F,user206@example.com,+18827678729,2778 Maple Ave,Denver,CO,58049,private,low,pending,mobile,2020-07-01,72,true
+2195fa50f69998b6e271919a87ccecf6,CUST00207,Patricia,Thompson,Patricia Thompson,1997-02-21,29,F,user207@example.com,+13790037430,6240 Maple Ave,Dallas,TX,81733,mass,medium,verified,online,2026-05-17,0,true
+431022f6ed661f0b8acf4b15021cfd71,CUST00208,Emma,Martin,Emma Martin,1997-02-22,29,M,user208@example.com,+18093810186,1728 Lake Ave,Phoenix,AZ,90962,mass,medium,verified,branch,2018-05-14,98,true
+1644f053bd484ac3c992411763770e9f,CUST00209,Richard,Lopez,Richard Lopez,1967-05-27,59,F,user209@example.com,+13268523764,655 Lake Ave,Austin,TX,75058,mass,medium,verified,online,2025-04-20,13,true
+6a2e055602fbdef8f43920ba780d0c9a,CUST00210,Mei,Jones,Mei Jones,1960-02-27,66,F,user210@example.com,+19643006927,1239 Maple Ave,Boston,MA,43540,private,low,pending,mobile,2018-01-22,102,true
+2e56ab02abb356b119a5a335dfe6c9a4,CUST00211,Chris,Lopez,Chris Lopez,1961-03-28,65,M,user211@example.com,+18124602775,1908 Maple Ave,New York,NY,16014,mass,low,verified,mobile,2022-08-02,46,false
+bcb74e38acdb2dac2bf66c8da856e727,CUST00212,Nancy,Garcia,Nancy Garcia,1972-12-03,53,F,user212@example.com,+13721326325,7489 Pine Ave,Philadelphia,PA,60556,private,medium,pending,online,2023-08-20,34,true
+3ee1c26e4e4def25f9da04b6913676c0,CUST00213,Mark,Chen,Mark Chen,2001-01-28,25,X,user213@example.com,+18368039983,9331 Hill Ave,Atlanta,GA,33758,affluent,medium,verified,branch,2019-03-23,87,true
+e07dc63850d3271711a507fb75947320,CUST00214,Thomas,Lee,Thomas Lee,1962-07-15,63,M,user214@example.com,+16348053984,8608 Lake Ave,Miami,FL,84057,mass,medium,failed,branch,2020-08-16,70,false
+237f05ec0228af12a68a524653af9ffa,CUST00215,Anthony,Jones,Anthony Jones,1970-08-12,55,X,user215@example.com,+14632445649,200 Cedar Ave,Charlotte,NC,76265,affluent,medium,verified,branch,2024-11-24,18,true
+cf3b9043c7b058939e57034a8065eae1,CUST00216,Fatima,Lee,Fatima Lee,1976-05-02,50,F,user216@example.com,+18027028768,3860 Maple Ave,Chicago,IL,70174,affluent,high,pending,branch,2025-06-08,12,true
+771382b9e7b9f5a02cf7f4ebe50d9a72,CUST00217,Michael,Gonzalez,Michael Gonzalez,1962-08-24,63,F,user217@example.com,+16448864257,9006 Maple Ave,Detroit,MI,21913,affluent,high,verified,online,2025-08-11,10,true
+15f35a2d0d8ea64cc030c9d8933d3111,CUST00218,Fatima,Harris,Fatima Harris,1958-04-28,68,X,user218@example.com,+14576770578,5962 Hill Ave,Columbus,OH,24945,mass,low,verified,mobile,2025-06-12,12,true
+00e9adfae89fabd6da05a2aba08e98c8,CUST00219,Michael,Johnson,Michael Johnson,1973-09-17,52,M,user219@example.com,+14114937010,6714 Maple Ave,San Francisco,CA,43330,affluent,low,verified,branch,2023-11-26,30,true
+474be46ad8be5e8a08b601627d2d4045,CUST00220,Mark,Johnson,Mark Johnson,1967-12-11,58,X,user220@example.com,+16824189681,7391 Hill Ave,Seattle,WA,96305,affluent,high,verified,referral,2024-04-15,26,true
+2b8ff9f3a763832e1a008b144905a159,CUST00221,Wei,Chen,Wei Chen,1958-09-14,67,X,user221@example.com,+19649686777,2913 Lake Ave,Denver,CO,32760,private,low,verified,referral,2018-09-24,93,true
+b442fc12f009acb69337f0e62ac18286,CUST00222,Sarah,Gonzalez,Sarah Gonzalez,1981-10-23,44,M,user222@example.com,+16168229907,7429 Cedar Ave,Dallas,TX,28111,affluent,high,failed,mobile,2023-09-13,33,true
+8a1122c93396fef0de8994986dac9491,CUST00223,Chris,Perez,Chris Perez,1995-04-07,31,M,user223@example.com,+16864788029,2923 Lake Ave,Phoenix,AZ,81105,private,medium,verified,mobile,2025-08-31,9,true
+cab0c9288e13c0c2a4698c395456efa3,CUST00224,Omar,Martinez,Omar Martinez,1997-12-14,28,F,user224@example.com,+15471642620,8574 Maple Ave,Austin,TX,13312,affluent,low,verified,branch,2025-08-22,9,true
+551e38ab0a05d3cb5538ac4ff808c580,CUST00225,Patricia,Thompson,Patricia Thompson,1965-05-22,61,M,user225@example.com,+17171144489,8876 Maple Ave,Boston,MA,57013,affluent,low,failed,online,2021-05-25,61,true
+904795e11b91709c5b199f510096cf36,CUST00226,Anthony,Gonzalez,Anthony Gonzalez,1999-05-23,27,F,user226@example.com,+17637805902,9056 Maple Ave,New York,NY,11699,private,medium,verified,referral,2025-09-22,8,true
+909db0ed38e8099eff0b3b82deeef7d9,CUST00227,Omar,White,Omar White,2000-11-12,25,X,user227@example.com,+17138795581,3180 Pine Ave,Philadelphia,PA,68827,mass,low,verified,online,2021-11-23,55,true
+bc39e2641f3d0ac4c55a10681492ecf0,CUST00228,David,Garcia,David Garcia,1957-07-09,68,X,user228@example.com,+15633603304,102 Pine Ave,Atlanta,GA,71122,private,low,verified,online,2026-02-13,3,true
+65ad14831d73c4bcde2e520ee4159b9e,CUST00229,Karen,Thomas,Karen Thomas,2004-11-20,21,X,user229@example.com,+14362919975,1204 Pine Ave,Miami,FL,78864,mass,low,failed,branch,2023-10-02,32,true
+aab1f2860251004ceb49fc84a877b2c1,CUST00230,Joseph,Nguyen,Joseph Nguyen,1989-09-13,36,M,user230@example.com,+14848999900,5434 Pine Ave,Charlotte,NC,48479,mass,high,failed,referral,2026-03-14,2,true
+48e0d6d9735cf4bd92e510e8b0821939,CUST00231,Emma,Chen,Emma Chen,1997-06-15,29,X,user231@example.com,+17342196989,663 Pine Ave,Chicago,IL,59987,mass,medium,verified,mobile,2026-04-13,1,true
+e389b600a38764d957a81004454c0e55,CUST00232,Arjun,Thomas,Arjun Thomas,2004-06-17,21,F,user232@example.com,+17568141480,3164 Pine Ave,Detroit,MI,77357,mass,low,verified,branch,2018-09-27,93,true
+f5f880d3ed3baae25a1eb4f45eb87f62,CUST00233,Michael,Miller,Michael Miller,1995-04-28,31,X,user233@example.com,+19854415724,7140 Maple Ave,Columbus,OH,99921,mass,low,pending,mobile,2019-04-22,86,true
+cef72906c3f6204c968e0ea1c881abe3,CUST00234,John,Jackson,John Jackson,1958-03-26,68,M,user234@example.com,+15912657541,6688 Hill Ave,San Francisco,CA,69129,private,medium,pending,mobile,2018-02-03,101,true
+b493f0e1168ff8296a2a3be611d4cd90,CUST00235,Emma,Williams,Emma Williams,1962-09-01,63,X,user235@example.com,+16490460681,1199 Pine Ave,Seattle,WA,75907,mass,medium,verified,branch,2018-07-22,96,true
+a641659b0913ae7abd88c658c7f47d88,CUST00236,Omar,Davis,Omar Davis,1980-11-01,45,M,user236@example.com,+15207283636,8951 Pine Ave,Denver,CO,93105,mass,medium,verified,branch,2022-08-13,46,true
+2efa5f620987e69582afb50b84001c1f,CUST00237,Omar,Moore,Omar Moore,1957-01-19,69,F,user237@example.com,+13308638549,5643 Cedar Ave,Dallas,TX,64087,private,high,verified,online,2026-04-08,2,true
+8793d000da5573b8fda3e937b464e89b,CUST00238,Liam,Patel,Liam Patel,1971-04-04,55,F,user238@example.com,+19951649725,9002 Hill Ave,Phoenix,AZ,94498,affluent,low,verified,branch,2020-04-20,74,true
+6479ad1ddf68ff043d6d2a87949e7443,CUST00239,Matthew,Jones,Matthew Jones,2001-10-16,24,M,user239@example.com,+12429690260,1153 Cedar Ave,Austin,TX,51652,affluent,medium,verified,mobile,2022-02-07,52,true
+81422c47795d27a6306fbc4b880083a9,CUST00240,Daniel,Davis,Daniel Davis,1978-06-14,48,M,user240@example.com,+19353839257,7155 Pine Ave,Boston,MA,57118,mass,medium,pending,referral,2020-10-19,68,true
+c69997f39d6f689c79b4b0abfd7a4d3c,CUST00241,Noah,Williams,Noah Williams,1974-08-18,51,M,user241@example.com,+19983114349,2303 Lake Ave,New York,NY,35746,mass,low,verified,branch,2025-06-25,11,true
+424e778351af180e008324517899c64c,CUST00242,Robert,Moore,Robert Moore,1992-07-25,33,M,user242@example.com,+18629150270,8852 Hill Ave,Philadelphia,PA,95709,mass,medium,pending,online,2025-08-17,9,true
+4d51645e6a4784f6dc2b370d142f83f5,CUST00243,Diego,Smith,Diego Smith,1987-09-03,38,M,user243@example.com,+19937021540,2727 Lake Ave,Atlanta,GA,28398,affluent,low,verified,online,2022-03-15,51,true
+422b0ed2882b68e1d46e87d0ac5a4df9,CUST00244,Lisa,Davis,Lisa Davis,1969-08-08,56,F,user244@example.com,+14871553289,8495 Pine Ave,Miami,FL,60868,affluent,medium,verified,branch,2025-06-02,12,true
+c727ccbadcebb92dd53e5dcf244e2c5d,CUST00245,Thomas,Jackson,Thomas Jackson,1988-11-27,37,X,user245@example.com,+14448819206,6181 Hill Ave,Charlotte,NC,57880,affluent,low,failed,mobile,2023-02-23,40,true
+df54c6fdbdd4026b9311d676460f033c,CUST00246,Mei,Sanchez,Mei Sanchez,1980-06-27,45,F,user246@example.com,+16323304129,2286 Hill Ave,Chicago,IL,31706,mass,low,failed,mobile,2024-04-17,26,true
+83629fa3cff144d1387eb00044756914,CUST00247,Linda,Perez,Linda Perez,1965-06-20,61,M,user247@example.com,+18075719494,5420 Maple Ave,Detroit,MI,73113,private,medium,pending,online,2021-03-06,64,true
+d86b3b30b6f795415327e37474ba9870,CUST00248,Liam,Jackson,Liam Jackson,1981-01-08,45,M,user248@example.com,+16873602656,8409 Maple Ave,Columbus,OH,85008,mass,low,verified,mobile,2020-11-27,67,false
+59d9bd0d2934568457e76d4a5e318811,CUST00249,Chris,Williams,Chris Williams,1993-10-21,32,M,user249@example.com,+18224281026,7733 Hill Ave,San Francisco,CA,32356,mass,medium,failed,online,2020-09-13,69,false
+fba7552f07751b0b09b9a21baae27381,CUST00250,Nancy,Chen,Nancy Chen,1987-05-06,39,F,user250@example.com,+18857058587,1137 Cedar Ave,Seattle,WA,59572,affluent,low,verified,branch,2020-10-22,68,true
+faf6557a86a3b95bbf90ecb7b0a0657b,CUST00251,Noah,Brown,Noah Brown,1987-11-14,38,M,user251@example.com,+18338809857,9837 Maple Ave,Denver,CO,79655,affluent,low,verified,referral,2021-09-28,57,true
+1c8f0b72b8bc4d512c6464e667e597f5,CUST00252,Mark,Lopez,Mark Lopez,1955-11-21,70,F,user252@example.com,+19291320337,7038 Cedar Ave,Dallas,TX,73192,affluent,medium,failed,branch,2020-10-18,68,true
+b3e59cb426edf4cea72e88195e151b51,CUST00253,Noah,Nguyen,Noah Nguyen,1985-04-28,41,X,user253@example.com,+13755124229,3106 Maple Ave,Phoenix,AZ,10932,affluent,high,verified,branch,2024-03-09,27,true
+7954e9248ac6f3d4edcb5d51a8ffcd6c,CUST00254,Elizabeth,Wilson,Elizabeth Wilson,1999-06-14,27,X,user254@example.com,+13089344285,8793 Hill Ave,Austin,TX,84012,mass,high,verified,referral,2024-11-07,19,true
+37d6654eef37f6238c72f049d482dbba,CUST00255,Fatima,Thomas,Fatima Thomas,1990-08-06,35,M,user255@example.com,+16245610678,9474 Pine Ave,Boston,MA,62183,private,low,verified,online,2021-07-18,59,true
+1c2e5b075bec28d113241d9f9c41426b,CUST00256,Nancy,Sanchez,Nancy Sanchez,1961-04-17,65,X,user256@example.com,+18932186158,862 Cedar Ave,New York,NY,61000,private,low,verified,online,2025-12-06,6,true
+a7c7dc0bc133ff48795ab6fba535e100,CUST00257,Jennifer,Martin,Jennifer Martin,1960-02-09,66,F,user257@example.com,+15111681099,6574 Lake Ave,Philadelphia,PA,96006,affluent,medium,failed,branch,2025-10-14,8,true
+11d9a09bb040a90613857207a72060e1,CUST00258,Sofia,Martinez,Sofia Martinez,1983-01-07,43,M,user258@example.com,+16439318351,9832 Lake Ave,Atlanta,GA,77608,private,low,failed,online,2020-11-16,67,true
+ce827a6e17c272b292e26cdc1839d275,CUST00259,Sarah,Harris,Sarah Harris,1996-01-06,30,F,user259@example.com,+17811639062,6484 Hill Ave,Miami,FL,86818,mass,high,verified,branch,2018-06-08,97,true
+ea03d844e219f10afc37333a69dfa3d0,CUST00260,Sarah,Davis,Sarah Davis,2001-09-19,24,X,user260@example.com,+16136298935,7460 Hill Ave,Charlotte,NC,85354,mass,medium,verified,referral,2019-09-10,82,true
+9f9cd9f09be387fcfc9066daa626b30e,CUST00261,Linda,Sanchez,Linda Sanchez,1959-09-10,66,X,user261@example.com,+16109035369,8823 Lake Ave,Chicago,IL,42786,private,medium,pending,referral,2026-02-18,3,true
+ab2768bfdcfd2d5e6a7ff760013c73a1,CUST00262,Mary,Thomas,Mary Thomas,1984-11-15,41,F,user262@example.com,+13107327477,6279 Cedar Ave,Detroit,MI,98724,private,low,verified,referral,2021-06-25,60,true
+ea34e97827bce42990ac8a40e5aa95f1,CUST00263,Chris,Williams,Chris Williams,1955-12-27,70,F,user263@example.com,+19188477794,5613 Maple Ave,Columbus,OH,82686,mass,medium,verified,mobile,2023-09-18,33,true
+7816b26c823dea1fb82be995f70ca634,CUST00264,Richard,Thomas,Richard Thomas,1966-12-22,59,M,user264@example.com,+17303689200,3975 Pine Ave,San Francisco,CA,37102,mass,low,verified,mobile,2021-10-09,56,true
+6334aae12f428b531db84a6c30ffee2e,CUST00265,James,Harris,James Harris,1960-11-22,65,X,user265@example.com,+16114549022,7911 Pine Ave,Seattle,WA,91352,mass,medium,failed,mobile,2020-02-04,77,true
+ec11a4286756915ae9ba78aae171db2e,CUST00266,Liam,Jones,Liam Jones,1987-05-13,39,F,user266@example.com,+18552983809,6943 Hill Ave,Denver,CO,80879,mass,high,verified,referral,2025-03-25,14,true
+ca3cf9c669ffe8a6e532a0ec75a58936,CUST00267,James,Smith,James Smith,1999-09-15,26,M,user267@example.com,+17924598153,1660 Pine Ave,Dallas,TX,57395,affluent,medium,verified,mobile,2020-08-04,71,true
+bc22e4cd901952081330b62479d258cb,CUST00268,Sandra,Miller,Sandra Miller,1994-06-12,32,F,user268@example.com,+19304505098,6109 Pine Ave,Phoenix,AZ,62506,mass,medium,verified,online,2021-05-16,61,true
+d7157f9f702c872fddf07dfc6c425c00,CUST00269,Anthony,Miller,Anthony Miller,1972-04-18,54,M,user269@example.com,+19731102000,2460 Hill Ave,Austin,TX,11276,mass,medium,pending,online,2021-02-24,64,true
+a0d0cb67c79e3c735f09d98f3bf36c06,CUST00270,Liam,Johnson,Liam Johnson,1986-05-09,40,F,user270@example.com,+16720060816,2686 Maple Ave,Boston,MA,38241,mass,medium,verified,referral,2025-12-31,5,true
+017e5323761b2e3d586b83558fb630fd,CUST00271,Thomas,Lopez,Thomas Lopez,1978-09-18,47,F,user271@example.com,+13768499634,5762 Lake Ave,New York,NY,36077,affluent,high,failed,online,2023-05-12,37,true
+55755ccfd04ccf62c91af254ce7c33ab,CUST00272,Arjun,Nguyen,Arjun Nguyen,1998-09-16,27,F,user272@example.com,+17931654769,4704 Hill Ave,Philadelphia,PA,92799,mass,low,verified,referral,2022-06-11,48,true
+05c355c194a3274ce2b2cd1797dade80,CUST00273,Chris,Thompson,Chris Thompson,1965-06-08,61,M,user273@example.com,+18895075943,6489 Pine Ave,Atlanta,GA,68313,mass,high,failed,referral,2024-02-03,28,true
+b2f9c3b627e6784c47b51578c9e5f9ac,CUST00274,Thomas,White,Thomas White,1956-03-24,70,F,user274@example.com,+12904397668,6515 Maple Ave,Miami,FL,22524,mass,medium,failed,branch,2024-03-06,27,true
+0de83efbd5621e114c6801c305f39037,CUST00275,Elizabeth,Williams,Elizabeth Williams,2003-02-04,23,F,user275@example.com,+13328736852,4063 Pine Ave,Charlotte,NC,68085,private,low,verified,online,2018-07-17,96,true
+02cc44720b81e944726adbffdab1776c,CUST00276,Omar,Chen,Omar Chen,1977-06-28,48,M,user276@example.com,+14355984014,2223 Lake Ave,Chicago,IL,33204,affluent,high,pending,referral,2018-01-22,102,true
+0fc3b98178501c45bce55af59ebc9651,CUST00277,Jennifer,Anderson,Jennifer Anderson,1974-06-16,52,M,user277@example.com,+13571027407,4266 Cedar Ave,Detroit,MI,49789,mass,low,failed,online,2025-09-10,9,true
+f220755e54ea4dc9d84c2229aab4f05c,CUST00278,Wei,Martinez,Wei Martinez,1989-01-23,37,F,user278@example.com,+15289383176,4809 Lake Ave,Columbus,OH,40305,mass,high,verified,online,2023-05-16,37,true
+d244d4984861a7e9f1458983d06aecc2,CUST00279,Anthony,Clark,Anthony Clark,1980-04-06,46,F,user279@example.com,+12947437263,1307 Hill Ave,San Francisco,CA,91962,mass,high,failed,mobile,2024-09-14,21,true
+3cf582024fd9cb5405ac02cb5a50c7ee,CUST00280,John,Garcia,John Garcia,1989-05-14,37,M,user280@example.com,+13243802345,7470 Lake Ave,Seattle,WA,69345,mass,high,pending,online,2022-11-24,43,true
+65f4f27cde92599962a1bef51ae27348,CUST00281,Michael,Martinez,Michael Martinez,1958-09-01,67,M,user281@example.com,+16832006587,7193 Maple Ave,Denver,CO,40514,mass,low,verified,referral,2023-01-05,41,true
+59d11c55a3de220c3c2e2e5db770a8b3,CUST00282,Robert,Hernandez,Robert Hernandez,1974-08-12,51,F,user282@example.com,+19917971064,2403 Maple Ave,Dallas,TX,44931,affluent,low,failed,referral,2021-06-14,60,true
+b2b39d0318962066860a66df0949cf01,CUST00283,Jessica,Gonzalez,Jessica Gonzalez,1971-07-27,54,F,user283@example.com,+17356520827,559 Cedar Ave,Phoenix,AZ,70402,private,low,failed,online,2020-04-27,74,false
+64934bce159be9eb9edf0acd5757c41b,CUST00284,Robert,White,Robert White,1974-06-06,52,X,user284@example.com,+14237361243,4160 Hill Ave,Austin,TX,93692,mass,low,verified,branch,2025-07-22,10,true
+dc20e8a24b60b33c539a2bed51910dcb,CUST00285,Sarah,Jackson,Sarah Jackson,1995-07-11,30,F,user285@example.com,+17994951007,3992 Maple Ave,Boston,MA,15504,affluent,medium,failed,online,2021-02-08,64,false
+69a4457c004835d71a946a1bf533ca92,CUST00286,Nancy,Chen,Nancy Chen,1965-08-03,60,F,user286@example.com,+12256732224,2531 Lake Ave,New York,NY,24076,mass,medium,verified,mobile,2023-02-08,40,true
+22243f727369d575688062e117324ba9,CUST00287,Anthony,Lopez,Anthony Lopez,1983-12-07,42,M,user287@example.com,+17371699450,656 Hill Ave,Philadelphia,PA,67344,affluent,medium,failed,referral,2025-12-15,5,false
+344e25c27f5061487fbd3fa95d700cd8,CUST00288,Sarah,Patel,Sarah Patel,1989-06-11,37,X,user288@example.com,+14381646593,1138 Lake Ave,Atlanta,GA,30319,affluent,medium,verified,mobile,2021-10-06,56,true
+e9be5afcb0e78b3cadfe64435335b3f8,CUST00289,Mary,Martin,Mary Martin,1995-09-13,30,M,user289@example.com,+19627933080,3922 Pine Ave,Miami,FL,18302,private,high,pending,online,2025-01-25,16,true
+645fd5aa948e8fa1c1768c81a48c647f,CUST00290,Daniel,Brown,Daniel Brown,1964-10-10,61,F,user290@example.com,+18542096490,1102 Maple Ave,Charlotte,NC,27009,mass,low,verified,branch,2025-09-01,9,true
+bf28b01ca4614e422ff09eb1981f9aca,CUST00291,Mei,Taylor,Mei Taylor,1957-10-21,68,X,user291@example.com,+19307088078,4203 Maple Ave,Chicago,IL,58018,mass,high,verified,branch,2025-04-04,14,true
+0404e45a5a169aa2ba8bb5c72a9fbdc8,CUST00292,Lisa,Moore,Lisa Moore,1960-08-26,65,F,user292@example.com,+15530577008,965 Lake Ave,Detroit,MI,44840,affluent,low,verified,mobile,2021-11-16,55,true
+cd0ddf1136b7fd208fb3554f6941462c,CUST00293,Anthony,Miller,Anthony Miller,1961-02-24,65,M,user293@example.com,+18554944812,4085 Lake Ave,Columbus,OH,91962,mass,high,failed,referral,2019-04-17,87,true
+2aebadecf2b7198cce814f0fe55054d9,CUST00294,Sandra,Nguyen,Sandra Nguyen,1977-11-15,48,F,user294@example.com,+17011407862,2965 Lake Ave,San Francisco,CA,62632,affluent,medium,verified,referral,2019-11-19,79,true
+17fc13920d3cb6dbe942a9fa42b299ec,CUST00295,Sandra,Clark,Sandra Clark,1975-06-14,51,M,user295@example.com,+14613115539,9236 Lake Ave,Seattle,WA,38039,affluent,high,verified,mobile,2023-06-18,36,true
+034cfe7e61dfd5675ce4c7627740f1cc,CUST00296,Noah,Smith,Noah Smith,1955-12-02,70,X,user296@example.com,+16875155978,4955 Maple Ave,Denver,CO,49365,mass,low,verified,branch,2025-08-13,10,true
+96809386e54cef95ebaa726548fc410c,CUST00297,Robert,Anderson,Robert Anderson,1990-10-19,35,M,user297@example.com,+12670474924,4351 Pine Ave,Dallas,TX,86304,mass,low,verified,mobile,2022-09-17,45,true
+fbc0c222ecb764ab476d72c826ad0b81,CUST00298,Daniel,Sanchez,Daniel Sanchez,1991-04-24,35,F,user298@example.com,+12742610535,9450 Maple Ave,Phoenix,AZ,88018,private,medium,verified,referral,2019-10-13,81,true
+7f17a5a7a9a45523905c2f9d0b0d2da2,CUST00299,Linda,Patel,Linda Patel,1976-06-27,49,M,user299@example.com,+19506222658,9878 Maple Ave,Austin,TX,93084,private,medium,verified,mobile,2019-01-25,89,true
+0ef828aac3806c8932182ee91c6b8ced,CUST00300,Joseph,Jones,Joseph Jones,1989-10-05,36,F,user300@example.com,+19188208608,6446 Hill Ave,Boston,MA,88005,affluent,high,verified,online,2026-01-11,5,true

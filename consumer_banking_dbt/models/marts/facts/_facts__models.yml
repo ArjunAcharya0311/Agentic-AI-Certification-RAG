@@ -1,0 +1,188 @@
+version: 2
+
+models:
+  - name: fct_transactions
+    description: "Atomic event fact, one row per account transaction. The ledger of all account activity (deposits, withdrawals, transfers, card purchases, fees, interest). Base for volume and flow metrics."
+    columns:
+      - name: transaction_key
+        description: "Primary key. Surrogate key hashed from transaction_id."
+        data_tests: [unique, not_null]
+      - name: transaction_id
+        description: "Degenerate dimension; the source transaction identifier retained for traceability."
+      - name: account_key
+        description: "Foreign key to dim_account."
+      - name: customer_key
+        description: "Foreign key to dim_customer."
+      - name: transaction_type_key
+        description: "Foreign key to dim_transaction_type."
+      - name: channel_key
+        description: "Foreign key to dim_channel (where the transaction originated)."
+      - name: merchant_key
+        description: "Foreign key to dim_merchant; populated for card purchases, otherwise an unknown-merchant key."
+      - name: date_key
+        description: "Foreign key to dim_date (transaction posting date)."
+      - name: transaction_ts
+        description: "Timestamp the transaction posted."
+      - name: transaction_amount
+        description: "Signed transaction amount; positive for credits (inflows), negative for debits (outflows)."
+      - name: running_balance
+        description: "Account balance immediately after this transaction posted."
+      - name: currency_code
+        description: "ISO 4217 currency of the transaction."
+
+  - name: fct_account_balances_daily
+    description: "Periodic snapshot fact, one row per account per day. End-of-day balances; backbone for average-daily-balance and deposit KPIs."
+    columns:
+      - name: account_balance_key
+        description: "Primary key. Surrogate key hashed from account_id and balance_date."
+        data_tests: [unique, not_null]
+      - name: account_key
+        description: "Foreign key to dim_account."
+      - name: customer_key
+        description: "Foreign key to dim_customer."
+      - name: product_key
+        description: "Foreign key to dim_product."
+      - name: date_key
+        description: "Foreign key to dim_date (the snapshot date)."
+      - name: balance_date
+        description: "The calendar date this balance snapshot represents."
+      - name: ledger_balance
+        description: "Posted (book) end-of-day balance, including all settled transactions."
+      - name: available_balance
+        description: "Balance available for withdrawal: ledger balance less holds and pending items."
+      - name: accrued_interest
+        description: "Interest accrued on the account but not yet posted as of this date."
+      - name: currency_code
+        description: "ISO 4217 currency of the account."
+
+  - name: fct_loan_balances_monthly
+    description: "Periodic snapshot fact, one row per loan account per month. Month-end loan position and delinquency status; drives credit-risk and lending KPIs."
+    columns:
+      - name: loan_balance_key
+        description: "Primary key. Surrogate key hashed from account_id and snapshot_month."
+        data_tests: [unique, not_null]
+      - name: account_key
+        description: "Foreign key to dim_account (the loan account)."
+      - name: customer_key
+        description: "Foreign key to dim_customer (the borrower)."
+      - name: product_key
+        description: "Foreign key to dim_product (the lending product)."
+      - name: date_key
+        description: "Foreign key to dim_date (month-end snapshot date)."
+      - name: snapshot_month
+        description: "First day of the month this snapshot represents."
+      - name: original_principal
+        description: "Principal amount originally disbursed at origination."
+      - name: outstanding_principal
+        description: "Principal still owed as of the snapshot month."
+      - name: interest_accrued
+        description: "Interest accrued on the loan during the snapshot month."
+      - name: scheduled_payment_amount
+        description: "Contractual payment amount due for the period."
+      - name: days_past_due
+        description: "Number of days the oldest unpaid scheduled payment is overdue; 0 if current."
+      - name: delinquency_bucket
+        description: "Aging band derived from days_past_due: current, 1-29, 30-59, 60-89, or 90+."
+      - name: is_non_performing
+        description: "True when the loan is 90+ days past due (non-performing, NPL)."
+      - name: interest_rate
+        description: "Annual interest rate in effect on the loan for the period."
+
+  - name: fct_customer_snapshot_monthly
+    description: "Periodic snapshot fact, one row per customer per month. Relationship-level summary powering cross-sell, attrition, and value KPIs."
+    columns:
+      - name: customer_snapshot_key
+        description: "Primary key. Surrogate key hashed from customer_id and snapshot_month."
+        data_tests: [unique, not_null]
+      - name: customer_key
+        description: "Foreign key to dim_customer."
+      - name: date_key
+        description: "Foreign key to dim_date (month-end snapshot date)."
+      - name: snapshot_month
+        description: "First day of the month this snapshot represents."
+      - name: total_deposit_balance
+        description: "Sum of the customer's deposit balances at month-end."
+      - name: total_loan_balance
+        description: "Sum of the customer's outstanding loan balances at month-end."
+      - name: total_relationship_balance
+        description: "Total relationship value: deposits plus loans (gross balances held)."
+      - name: deposit_account_count
+        description: "Number of active deposit accounts the customer holds."
+      - name: loan_account_count
+        description: "Number of active loan accounts the customer holds."
+      - name: product_holding_count
+        description: "Distinct products held; the cross-sell depth measure."
+      - name: is_active
+        description: "True if the customer held at least one active account during the month."
+      - name: is_attrited
+        description: "True if the customer closed their last remaining account this month (churn flag)."
+
+  - name: fct_applications
+    description: "Accumulating snapshot fact, one row per product/loan application. Milestone dates across the lifecycle; source for acquisition-funnel and approval-rate KPIs."
+    columns:
+      - name: application_key
+        description: "Primary key. Surrogate key hashed from application_id."
+        data_tests: [unique, not_null]
+      - name: application_id
+        description: "Degenerate dimension; the source application identifier."
+      - name: customer_key
+        description: "Foreign key to dim_customer (applicant)."
+      - name: product_key
+        description: "Foreign key to dim_product (product applied for)."
+      - name: channel_key
+        description: "Foreign key to dim_channel (application channel)."
+      - name: branch_key
+        description: "Foreign key to dim_branch (originating branch, if applicable)."
+      - name: submitted_date
+        description: "Date the application was submitted (funnel entry milestone)."
+      - name: reviewed_date
+        description: "Date the application entered review; null if not yet reviewed."
+      - name: decision_date
+        description: "Date an approve/decline decision was made; null if pending."
+      - name: funded_date
+        description: "Date funds were disbursed / account opened; null if never funded."
+      - name: days_to_decision
+        description: "Lag in days from submitted_date to decision_date."
+      - name: days_to_funding
+        description: "Lag in days from decision_date to funded_date."
+      - name: application_status
+        description: "Current status: submitted, in_review, approved, declined, funded, or withdrawn."
+      - name: requested_amount
+        description: "Amount the applicant requested."
+      - name: approved_amount
+        description: "Amount approved; may differ from requested or be null if declined."
+      - name: funded_amount
+        description: "Amount actually disbursed; null if not funded."
+      - name: decline_reason
+        description: "Reason code/text when the application was declined."
+
+  - name: fct_service_interactions
+    description: "Atomic event fact, one row per customer service interaction. Supports service-quality and complaint KPIs."
+    columns:
+      - name: interaction_key
+        description: "Primary key. Surrogate key hashed from interaction_id."
+        data_tests: [unique, not_null]
+      - name: interaction_id
+        description: "Degenerate dimension; the source interaction identifier."
+      - name: customer_key
+        description: "Foreign key to dim_customer."
+      - name: channel_key
+        description: "Foreign key to dim_channel (how the customer made contact)."
+      - name: employee_key
+        description: "Foreign key to dim_employee (staff member handling the interaction)."
+      - name: date_key
+        description: "Foreign key to dim_date (interaction date)."
+      - name: interaction_ts
+        description: "Timestamp the interaction occurred."
+      - name: interaction_type
+        description: "Type of contact: inquiry, complaint, service_request, or dispute."
+      - name: interaction_reason
+        description: "Reason or topic of the interaction."
+      - name: is_complaint
+        description: "True when the interaction is classified as a complaint."
+      - name: is_resolved
+        description: "True when the interaction was resolved (at first contact or on close)."
+      - name: resolution_time_minutes
+        description: "Minutes taken to resolve the interaction."
+      - name: satisfaction_score
+        description: "Post-interaction satisfaction score, where captured."

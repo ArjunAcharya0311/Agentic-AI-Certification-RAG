@@ -1,0 +1,2 @@
+"""DuckDB aggregate analysis route."""
+

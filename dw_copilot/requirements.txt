@@ -1,0 +1,15 @@
+# --- ingestion pipeline ---
+sqlglot>=25.0.0          # column-level lineage + expression extraction
+pyyaml>=6.0              # parse dbt _*__models.yml schema files
+neo4j>=5.20.0            # official Neo4j Python driver (Bolt)
+python-dotenv>=1.0.0     # load .env
+duckdb>=1.0.0            # local final-table analysis database
+
+# --- chat agent + UI (built in a later phase) ---
+langchain>=1.0.0
+langgraph>=0.2.0
+langchain-openai>=0.2.0
+langchain-neo4j>=0.1.0
+streamlit>=1.36.0
+openai>=2.0.0
+tiktoken>=0.7.0

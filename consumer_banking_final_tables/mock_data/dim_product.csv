@@ -1,0 +1,15 @@
+product_key,product_id,product_name,product_family,product_category,base_interest_rate,rate_type,fee_schedule_code,is_active
+9a9a6ba962674204f70df948676660ed,PROD01,Everyday Checking,deposit,checking,0.001,variable,FS_CHK,true
+6e2be6382a5ab1a93a58f1c3be162423,PROD02,Student Checking,deposit,checking,0.0,variable,FS_CHK,true
+d9bfbc8d3b10192bd25eb9459e9528d4,PROD03,Premier Checking,deposit,checking,0.0025,variable,FS_CHK,true
+f59a488150102c93f7c13f5509ffe430,PROD04,High-Yield Savings,deposit,savings,0.04,variable,FS_SAV,true
+5aa64de30d8ae55f18cf4e7e40255bfd,PROD05,Basic Savings,deposit,savings,0.015,variable,FS_SAV,true
+fafcfc4d7f3bb25cb5f7f1dadddaa1c8,PROD06,12-Month CD,deposit,cd,0.0475,fixed,FS_CD,true
+e34a2743ac4c6fa11bf86f8d4471f02f,PROD07,Money Market,deposit,money_market,0.035,variable,FS_MM,true
+bf4f4fa41095bc174307d422e877ddff,PROD08,30-Year Fixed Mortgage,lending,mortgage,0.0675,fixed,FS_MTG,true
+cf7e29ff20f3729f0106932ccf85114b,PROD09,15-Year Fixed Mortgage,lending,mortgage,0.06,fixed,FS_MTG,true
+e24d7632e956c4e153cfb6ded4b15942,PROD10,Personal Loan,lending,personal_loan,0.11,fixed,FS_PL,true
+0d58491d0776b9c7daa7e251b8f3913c,PROD11,Auto Loan,lending,auto_loan,0.0725,fixed,FS_AUTO,true
+72c3000a5a92debd95995a9f1401b67e,PROD12,Rewards Credit Card,card,credit_card,0.1999,variable,FS_CC,true
+12913fc45ea3f2086526f654993c884e,PROD13,Cash Back Credit Card,card,credit_card,0.2199,variable,FS_CC,true
+c4a7d3c03b002f2e9ca9783b6f6e2061,PROD14,Secured Credit Card,card,credit_card,0.2499,variable,FS_CC,true

@@ -1,0 +1,61 @@
+merchant_key,merchant_id,merchant_name,mcc_code,mcc_description,merchant_city,merchant_state,merchant_country
+6b5b4c3abf4891f024f5d20a86fe28ec,MER0001,CityStore #86,5311,Department Stores,Columbus,OH,US
+6fa72ac9d9341fd78653aac72ea014f5,MER0002,Grand Hotel #90,7011,Hotels,Charlotte,NC,US
+e6d3671cf449742e4029737483cae9d4,MER0003,QuickFuel #25,5311,Department Stores,Columbus,OH,US
+c27b50e058d1190f4b626ff9bded1b21,MER0004,Grand Hotel #87,7011,Hotels,Seattle,WA,US
+ad33f85d0931d9041e8100cecd51a8d0,MER0005,UrbanGoods #39,5541,Gas Stations,San Francisco,CA,US
+e64b37df5b24f3533fd700e90ff68016,MER0006,JetSet #1,7011,Hotels,Columbus,OH,US
+ce55e7c3ff81ef6d66190e3b5442f373,MER0007,SkyHigh Air #56,5311,Department Stores,Miami,FL,US
+f9a1e2dcea129a78f2d8566b09410d7d,MER0008,GreenGrocer #42,5999,Retail,San Francisco,CA,US
+2cf60f9adc23d4709b8092918b6c4d19,MER0009,CarePlus Rx #87,5912,Pharmacies,Detroit,MI,US
+ee6bf65b798c71e0b22a94c602015e7e,MER0010,CarePlus Rx #95,4511,Airlines,Columbus,OH,US
+fb6495a00b6c7820a1bd16a260a7b0d0,MER0011,CornerCafe #37,5541,Gas Stations,Seattle,WA,US
+b9fd669fb14e49089c49921454b16f90,MER0012,GreenGrocer #80,4900,Utilities,Seattle,WA,US
+54f810508a8ba050a7e488b4e0b02b63,MER0013,JetSet #97,5732,Electronics,New York,NY,US
+b3b18091674b82a99e69c1f7cff79205,MER0014,CityStore #29,4511,Airlines,Seattle,WA,US
+cc363d6197bee786ef2d6244cf6fa66a,MER0015,FreshMart #6,4511,Airlines,Philadelphia,PA,US
+e69ea1261ffc24b913f3ef8e59446c84,MER0016,UrbanGoods #99,4511,Airlines,Detroit,MI,US
+d13a66d9ef5e6afc4880824d78fcbea0,MER0017,Grand Hotel #81,5812,Restaurants,Detroit,MI,US
+fb73428af58c4f956713e9c8239c23c2,MER0018,BurgerBarn #90,5999,Retail,Atlanta,GA,US
+0a945216bc91e30d0a2091cbf24aaa65,MER0019,Grand Hotel #32,7011,Hotels,Detroit,MI,US
+a18d8df9d81e7ebc464651fcedd7436e,MER0020,BurgerBarn #1,5541,Gas Stations,Seattle,WA,US
+713648144dc2987a557ff0de30ecb40f,MER0021,Grand Hotel #29,5812,Restaurants,Dallas,TX,US
+bea7efe679f681ce1c798ff5623c9ac1,MER0022,BurgerBarn #67,5541,Gas Stations,Dallas,TX,US
+456270fad0a6365cf72a46ad55066f21,MER0023,PowerCo #32,5912,Pharmacies,Boston,MA,US
+bbb98a14138db8e7005346e786dbd33c,MER0024,QuickFuel #60,5812,Restaurants,Detroit,MI,US
+8474dbb0ed09f545455993e3a53dbdb8,MER0025,UrbanGoods #41,4900,Utilities,Columbus,OH,US
+d7f93f61ecd84150ff51e044c2bf6024,MER0026,JetSet #93,5912,Pharmacies,San Francisco,CA,US
+5e0c18b0066a4bd7f20b6c799a0d8f06,MER0027,JetSet #71,4900,Utilities,Chicago,IL,US
+5f5ccbc59ba87ac3286654688808a1fb,MER0028,QuickFuel #96,5912,Pharmacies,Austin,TX,US
+62b1476ea53bc3dc87ad4f0e5c40108f,MER0029,CityStore #97,5912,Pharmacies,Detroit,MI,US
+bb902ec3cbd42853f4b21becf7ee8f21,MER0030,GreenGrocer #36,4511,Airlines,Phoenix,AZ,US
+370d369f701316ddf2d3abfa92d57f55,MER0031,GreenGrocer #31,4900,Utilities,Detroit,MI,US
+8286b083262522f8a8259d5ad622c4e0,MER0032,CornerCafe #92,5311,Department Stores,Detroit,MI,US
+67d733cd13c042eb3d95587989f6a955,MER0033,CityStore #43,5311,Department Stores,Atlanta,GA,US
+551ea4837709097fef09b7cc9dcb4245,MER0034,PowerCo #11,5732,Electronics,Austin,TX,US
+5143fbe56850ca733fb7133172cde2f4,MER0035,SkyHigh Air #50,5541,Gas Stations,Philadelphia,PA,US
+4d1f4dbeb79a478dcb4826b0fdfa9c26,MER0036,SkyHigh Air #9,5541,Gas Stations,Denver,CO,US
+214c5c7b1c0d52479e6ef7a4911cc053,MER0037,TechWorld #70,7011,Hotels,Chicago,IL,US
+c6a001f1ac3f58c00c84611738b5fc84,MER0038,FreshMart #27,5912,Pharmacies,Chicago,IL,US
+1e26de0c0fbd853c2dcb94312962bde7,MER0039,MegaMall #99,7011,Hotels,Chicago,IL,US
+e8aabf3d4708e84c6a447f8abbc94bf3,MER0040,FreshMart #98,5999,Retail,Denver,CO,US
+3c5cf53c9d4f3092d4ec159f86947e5a,MER0041,CarePlus Rx #1,5999,Retail,Chicago,IL,US
+fd097046fe0653bc9a4f8790f069bd48,MER0042,FuelFast #50,5732,Electronics,Miami,FL,US
+14314dd9b24ec23126ccd685856f6cef,MER0043,BurgerBarn #95,7011,Hotels,Columbus,OH,US
+6535aadd2f91566ffa8f2e3d2fe4c01e,MER0044,UrbanGoods #29,4900,Utilities,Dallas,TX,US
+43622a68abead8f0c9897e58b7d2821d,MER0045,CityStore #56,5912,Pharmacies,Atlanta,GA,US
+5b82faf3cf3fb751d670eb51bc550a13,MER0046,Grand Hotel #44,5912,Pharmacies,Boston,MA,US
+5150fbcfc08ca0cc367c3550acf3e5cd,MER0047,QuickFuel #60,7011,Hotels,Denver,CO,US
+a34a7bba99d37f78c66d8501b5fa0076,MER0048,PowerCo #4,5541,Gas Stations,San Francisco,CA,US
+3db5de7e0a0e848c444a3262f4499756,MER0049,UrbanGoods #85,7011,Hotels,San Francisco,CA,US
+3c83839457d4c7c2c62bbdf61094034b,MER0050,GreenGrocer #55,5411,Grocery Stores,New York,NY,US
+646d59ed0c954bd8dd853b21ba4866f5,MER0051,CarePlus Rx #24,5541,Gas Stations,Phoenix,AZ,US
+b6d86607ff591477e72b56d47ecef5a1,MER0052,Grand Hotel #42,5411,Grocery Stores,Miami,FL,US
+57b2aa37f2fd1262955f775e191c6dbf,MER0053,TechWorld #44,4511,Airlines,Detroit,MI,US
+730351f94fbbdd3b0c85b02c859e6939,MER0054,FuelFast #54,7011,Hotels,Miami,FL,US
+b9e4ea0ad96e3e2bf37dc5335185648b,MER0055,CornerCafe #61,5311,Department Stores,Phoenix,AZ,US
+7b3de88f53ddb9cad8d8f68014f0e7fc,MER0056,PowerCo #7,5411,Grocery Stores,Denver,CO,US
+930a697b51d1f3c7d485613ec715d62e,MER0057,GreenGrocer #9,5732,Electronics,Atlanta,GA,US
+54d4eb88076b759763e7ae04d06cbcc8,MER0058,FreshMart #32,5411,Grocery Stores,Dallas,TX,US
+e3c387d01ca70af9e40a0b1d7822d181,MER0059,FreshMart #80,4511,Airlines,Phoenix,AZ,US
+4671e0d7c5584e511176518b5a41c501,MER0060,QuickFuel #61,5541,Gas Stations,Atlanta,GA,US

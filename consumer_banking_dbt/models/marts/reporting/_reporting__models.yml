@@ -1,0 +1,77 @@
+version: 2
+
+models:
+  - name: deposits_monthly
+    description: "Semantic-layer KPI table. One row per month x deposit product_category. Deposit balances, mix, CASA ratio, and growth for deposit reporting."
+    data_tests:
+      - dbt_utils.unique_combination_of_columns:
+          combination_of_columns: [month_start, product_category]
+    columns:
+      - name: month_start
+        description: "First day of the reporting month."
+      - name: product_category
+        description: "Deposit product category, e.g. checking, savings, cd, money_market."
+      - name: active_account_count
+        description: "Distinct deposit accounts with a balance in the category that month."
+      - name: total_avg_daily_balance
+        description: "Sum across accounts of each account's average daily balance for the month. The primary deposit-volume measure."
+      - name: total_month_end_balance
+        description: "Sum of accounts' last (month-end) ledger balances in the category."
+      - name: total_deposits_avg_balance
+        description: "Total average daily balance across all deposit categories for the month (window total, repeated on each row)."
+      - name: casa_ratio
+        description: "Current+Savings share of total deposits: (checking + savings avg daily balance) / total deposit avg daily balance for the month."
+      - name: mom_balance_change
+        description: "Month-over-month change in total_avg_daily_balance for the category."
+
+  - name: lending_portfolio_monthly
+    description: "Semantic-layer KPI table. One row per month x lending product_category. Loan book size, originations, yield, delinquency, and NPL metrics."
+    data_tests:
+      - dbt_utils.unique_combination_of_columns:
+          combination_of_columns: [month_start, product_category]
+    columns:
+      - name: month_start
+        description: "First day of the reporting month."
+      - name: product_category
+        description: "Lending product category, e.g. mortgage, personal_loan, auto_loan, credit_card."
+      - name: active_loan_count
+        description: "Distinct loan accounts with an outstanding balance in the category that month."
+      - name: total_outstanding_principal
+        description: "Sum of outstanding principal across loans in the category (loan book size)."
+      - name: originated_loan_count
+        description: "Number of loans funded in the category during the month."
+      - name: originated_amount
+        description: "Total funded amount of loans originated in the category during the month."
+      - name: portfolio_yield
+        description: "Average annual interest rate across the active loans in the category."
+      - name: delinquent_balance
+        description: "Outstanding principal on loans in any past-due bucket (not current)."
+      - name: delinquency_rate
+        description: "Delinquent balance as a share of total outstanding principal."
+      - name: npl_balance
+        description: "Outstanding principal on non-performing loans (90+ days past due)."
+      - name: npl_ratio
+        description: "Non-performing balance as a share of total outstanding principal."
+
+  - name: profitability_monthly
+    description: "Semantic-layer KPI table. One row per month. Net interest income, net interest margin, fee income, and cost of funds."
+    data_tests:
+      - dbt_utils.unique_combination_of_columns:
+          combination_of_columns: [month_start]
+    columns:
+      - name: month_start
+        description: "First day of the reporting month."
+      - name: interest_income
+        description: "Interest earned on the loan book during the month."
+      - name: interest_expense
+        description: "Interest paid out on deposits during the month (cost of funds)."
+      - name: net_interest_income
+        description: "Interest income less interest expense (NII)."
+      - name: fee_income
+        description: "Total fee income recognized from fee transactions during the month."
+      - name: avg_earning_assets
+        description: "Average earning assets (loan book) used as the NIM denominator."
+      - name: net_interest_margin
+        description: "NII divided by average earning assets (monthly). Multiply by 12 to annualize."
+      - name: total_operating_income
+        description: "Net interest income plus fee income for the month."

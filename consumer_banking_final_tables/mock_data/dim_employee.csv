@@ -1,0 +1,41 @@
+employee_key,employee_id,first_name,last_name,full_name,job_title,role_type,branch_key,hire_date,is_active
+8716373300f83a9ea77b23ef9934add9,EMP0001,Priya,Jones,Thomas Jones,Financial Advisor,advisor,750643d3228ff50caba1cbe6c363ef93,2017-12-18,true
+6128b4ef20cc84f50850cc28df76e6a8,EMP0002,Olivia,Gonzalez,Lisa Davis,Financial Advisor,advisor,bd13ca3a5918c88b12a70fa056b8438c,2014-09-16,true
+a88668487323ebf85039903da72ff922,EMP0003,Linda,Jones,William Sanchez,Relationship Manager,relationship_manager,d5634f0810004204020a9263da1362e0,2023-10-03,true
+9979ce85bb2423bf9cada97ee757e9c9,EMP0004,Thomas,Moore,James Perez,Financial Advisor,advisor,069c3241de7525587bc9c632d75355c0,2013-11-18,true
+8c485e3c65cb0808a6591cafffcc6474,EMP0005,Chris,Wilson,William Anderson,Teller,teller,3bcfd3c1492ea95028552966c0a9f692,2010-12-24,true
+600d41589c1a17a25e46ff385b84f58c,EMP0006,Michael,Patel,Karen Clark,Loan Officer,loan_officer,069c3241de7525587bc9c632d75355c0,2016-03-12,true
+b47264f882656566e56cc48eb2e472a3,EMP0007,Daniel,Thomas,Mary Brown,Relationship Manager,relationship_manager,dfdb5a77adc5b396203ecce84d03f26e,2021-05-08,false
+9c8a51bccff0a0cb4372119bb4be0ee1,EMP0008,Mei,Clark,John Harris,Relationship Manager,relationship_manager,3bcfd3c1492ea95028552966c0a9f692,2014-03-22,true
+d5739f1fb73c82b67746d79f67b94607,EMP0009,Sofia,Patel,Noah Wilson,Loan Officer,loan_officer,7bc4c7afc93126be21ad28290b26e90f,2016-09-25,true
+1957924405630cf76a852908c9a7d955,EMP0010,Karen,Gonzalez,Lisa Anderson,Loan Officer,loan_officer,e2083749cbf646fe2373a4cf6592d995,2024-02-08,true
+4aee53b6ab31e6301e0586c2f69a703f,EMP0011,Olivia,Moore,Joseph Jackson,Teller,teller,5ad250663fc82bab59adcb856c81472a,2017-01-03,true
+1d3d547d88e36d689546960bb6a58888,EMP0012,John,Nguyen,Robert Patel,Relationship Manager,relationship_manager,db24eef1f276332a5fa390ff1a3c9684,2020-02-17,true
+cca5430c58053629515256345894b51a,EMP0013,Omar,Jones,Liam Jackson,Financial Advisor,advisor,db24eef1f276332a5fa390ff1a3c9684,2025-04-26,true
+36f7e77321cb66b5b8fe9d4cee4f9595,EMP0014,Michael,Brown,Sandra Lopez,Financial Advisor,advisor,db24eef1f276332a5fa390ff1a3c9684,2023-07-15,true
+be7d18fdf791b8a0d6e34e57dc9ffb72,EMP0015,Michael,Johnson,Betty White,Relationship Manager,relationship_manager,faae44f57ec6961a45c55dbbc44c2e2e,2020-02-08,true
+97afeaf6a7c1a6a910cea3cac8462186,EMP0016,Sandra,Garcia,Sarah Anderson,Financial Advisor,advisor,1cdfffbb030617fac6873d6f46463a9e,2017-02-15,true
+21a7e69d0a32144ac65177a9a5acbdbd,EMP0017,Omar,Clark,James Williams,Relationship Manager,relationship_manager,5ad250663fc82bab59adcb856c81472a,2017-03-14,true
+00d2a00a4276b1afefb9a202a04665e6,EMP0018,Betty,Nguyen,Patricia Garcia,Loan Officer,loan_officer,d5634f0810004204020a9263da1362e0,2022-01-13,true
+a04230ee00718b201f1a69e0de560c59,EMP0019,Sandra,Thompson,Fatima Perez,Financial Advisor,advisor,7bc4c7afc93126be21ad28290b26e90f,2025-03-07,true
+98faf3da5525edbee8d071b3d2495c1e,EMP0020,Omar,Johnson,Daniel Johnson,Relationship Manager,relationship_manager,dfdb5a77adc5b396203ecce84d03f26e,2011-10-16,true
+7774ddb5ffcb28748bf3f0ee3325bf7e,EMP0021,Diego,Williams,Barbara Williams,Loan Officer,loan_officer,5ad250663fc82bab59adcb856c81472a,2012-11-28,true
+92ef2583b83fb9b2a06001b0c00909e9,EMP0022,Liam,Davis,Olivia Martin,Relationship Manager,relationship_manager,bd13ca3a5918c88b12a70fa056b8438c,2011-10-03,true
+f1187daed2056d8a6ee3fe5a27d3c816,EMP0023,Thomas,Miller,Daniel Davis,Teller,teller,bd13ca3a5918c88b12a70fa056b8438c,2018-07-05,true
+42de4734e2461dfd57b508c8d8ac4c1a,EMP0024,Daniel,Chen,John Smith,Teller,teller,c504a834273a157b8b4ebba06f5e7ab6,2024-10-19,true
+4f3c9e204aa7b21d94e1fe50faa2c161,EMP0025,Susan,Taylor,Thomas Jones,Relationship Manager,relationship_manager,069c3241de7525587bc9c632d75355c0,2021-02-08,true
+0fe160dd42e0890879724cfb2ea7cbe5,EMP0026,Omar,Thompson,Karen Martin,Loan Officer,loan_officer,c504a834273a157b8b4ebba06f5e7ab6,2010-11-27,true
+e5e2cfa0bf7459f7814f219d4d5dfd74,EMP0027,David,Rodriguez,Linda Nguyen,Relationship Manager,relationship_manager,bd13ca3a5918c88b12a70fa056b8438c,2013-12-18,true
+32c33c3b839fd1ba9b3f123a5c7cdf45,EMP0028,Susan,Thompson,Nancy Miller,Teller,teller,dfdb5a77adc5b396203ecce84d03f26e,2018-09-16,true
+49508f42ff1cc0a254b4ae709619fadd,EMP0029,Sandra,Clark,Sarah Johnson,Relationship Manager,relationship_manager,3bcfd3c1492ea95028552966c0a9f692,2010-06-25,true
+e92e42f31bfc38d9313b7b47efa50c9a,EMP0030,Arjun,Moore,Sandra Moore,Teller,teller,1cdfffbb030617fac6873d6f46463a9e,2010-02-03,true
+f05816dddbda7cd99c9b2a2df12a6a73,EMP0031,Robert,Clark,Lisa Jackson,Loan Officer,loan_officer,069c3241de7525587bc9c632d75355c0,2014-07-05,false
+7c28b3fa3d58dad5a44a1f03cc427f88,EMP0032,Robert,Nguyen,Matthew Miller,Teller,teller,bd13ca3a5918c88b12a70fa056b8438c,2017-11-04,true
+2965f643b480eb76b23ff85876f6363f,EMP0033,Elizabeth,Chen,Jessica Patel,Financial Advisor,advisor,dfdb5a77adc5b396203ecce84d03f26e,2015-03-14,false
+6ed5de5d3b31e8fb052c2e740674b13d,EMP0034,Mark,Sanchez,Jessica Rodriguez,Teller,teller,707944d3b1b4ac6acc44584953f9829a,2015-12-04,true
+b2d9eedba7a818cc0fbb82b04e0ed613,EMP0035,Wei,Davis,Richard Clark,Relationship Manager,relationship_manager,d5634f0810004204020a9263da1362e0,2024-06-10,true
+1b1d7c60e6eeb9b6fa8dfd70b37752a4,EMP0036,Mary,Perez,Richard Gonzalez,Loan Officer,loan_officer,db24eef1f276332a5fa390ff1a3c9684,2020-05-28,false
+80d4758ec91553c8c3682ad440f02595,EMP0037,Diego,Gonzalez,Omar Hernandez,Teller,teller,2dc220ba0a154a2b1cd21e7c2e59ecfe,2010-02-09,true
+17f9083287a91fcd7077ae97c861df78,EMP0038,Michael,Martin,Sandra Lopez,Teller,teller,5ad250663fc82bab59adcb856c81472a,2020-07-20,true
+f0cbdc54a26b220aa4e8097bffb23c58,EMP0039,Liam,Miller,Thomas Johnson,Relationship Manager,relationship_manager,750643d3228ff50caba1cbe6c363ef93,2023-01-17,true
+b164f140820dc754d642b688121c9ebf,EMP0040,Sandra,Williams,Nancy Martin,Loan Officer,loan_officer,2dc220ba0a154a2b1cd21e7c2e59ecfe,2020-11-28,true

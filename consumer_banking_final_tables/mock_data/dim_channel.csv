@@ -1,0 +1,7 @@
+channel_key,channel_id,channel_name,channel_group,is_digital
+e36fe09eceee9fa8f63747109d31cac5,CH1,branch,physical,false
+79a66be7a0427b4ce07a201d58f80d0c,CH2,atm,physical,false
+6c88494b48501a9de03abd4b7056cd33,CH3,online,digital,true
+ec9eb60d9c94f6b9ca2ecd6db52e158c,CH4,mobile,digital,true
+9906695eb33d2d71b9fcc9a693bc1c68,CH5,call_center,assisted,false
+fb35b15b134c9f9ac4abc9d97d0ce305,CH6,pos,physical,false

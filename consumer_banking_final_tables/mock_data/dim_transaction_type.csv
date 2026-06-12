@@ -1,0 +1,12 @@
+transaction_type_key,transaction_type_id,transaction_type_name,transaction_category,direction,is_fee,is_interest
+2489103ad3f13489b45e5c5051f8361b,TT01,Customer Deposit,deposit,credit,false,false
+c99c356c34c5ccf8d99f69fd93ab6cdc,TT02,Cash Withdrawal,withdrawal,debit,false,false
+5386ffa2e810a507516e4001d3571e79,TT03,Transfer In,transfer,credit,false,false
+90dfcef3fce7af44a9100a46211256d6,TT04,Transfer Out,transfer,debit,false,false
+08c85811dc65c7c0e3c6c9ac7e379e37,TT05,ACH Credit,deposit,credit,false,false
+d7fc89e189b7f21bdb11c0c5285b4159,TT06,ACH Debit,withdrawal,debit,false,false
+dd5cdd96737f19288aebd9d0d9ac88cf,TT07,Card Purchase,purchase,debit,false,false
+cf55f18c287689a268965e4df4ba2b06,TT08,Monthly Maintenance Fee,fee,debit,true,false
+9564a06f4847c8e55064fb22e1e6f7bf,TT09,Overdraft Fee,fee,debit,true,false
+82d9b53e8551dcac9fbbb08c95ddbae0,TT10,ATM Fee,fee,debit,true,false
+741d1cff6d136f94a4cf4061bc54e965,TT11,Interest Paid,interest,credit,false,true

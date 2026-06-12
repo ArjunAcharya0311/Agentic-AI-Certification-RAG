@@ -1,0 +1,243 @@
+version: 2
+
+models:
+  - name: dim_date
+    description: "Conformed calendar date dimension, one row per day. Time spine for every fact and the basis for banking period logic (month-end, business days, fiscal periods)."
+    columns:
+      - name: date_key
+        description: "Primary key. Date in YYYYMMDD integer form; joins to date_key on every fact."
+        data_tests: [unique, not_null]
+      - name: date_day
+        description: "The calendar date itself (DATE)."
+      - name: day_of_week
+        description: "Day of week as integer, 0 = Sunday through 6 = Saturday (DuckDB dow convention)."
+      - name: day_name
+        description: "Full weekday name, e.g. Monday."
+      - name: day_of_month
+        description: "Day number within the month, 1-31."
+      - name: day_of_year
+        description: "Day number within the year, 1-366."
+      - name: week_of_year
+        description: "ISO week number within the year."
+      - name: month_number
+        description: "Month number, 1-12."
+      - name: month_name
+        description: "Full month name, e.g. January."
+      - name: quarter_number
+        description: "Calendar quarter, 1-4."
+      - name: year_number
+        description: "Four-digit calendar year."
+      - name: is_weekend
+        description: "True when the day falls on Saturday or Sunday."
+      - name: is_month_end
+        description: "True when the day is the last calendar day of its month."
+      - name: is_business_day
+        description: "True for Monday-Friday. Does not account for bank holidays; extend with a holiday calendar if required."
+
+  - name: dim_customer
+    description: "Conformed customer dimension, one row per customer (current state, Type 1). Demographics, segmentation, KYC, and acquisition attributes."
+    columns:
+      - name: customer_key
+        description: "Primary key. Surrogate key hashed from customer_id."
+        data_tests: [unique, not_null]
+      - name: customer_id
+        description: "Natural/business key from the source core-banking system."
+      - name: first_name
+        description: "Customer given name."
+      - name: last_name
+        description: "Customer family name."
+      - name: full_name
+        description: "Concatenation of first and last name for display."
+      - name: date_of_birth
+        description: "Customer date of birth."
+      - name: age
+        description: "Current age in whole years, derived from date_of_birth."
+      - name: gender
+        description: "Self-reported gender as captured at onboarding."
+      - name: email
+        description: "Primary email address on file."
+      - name: phone_number
+        description: "Primary contact phone number."
+      - name: address_line
+        description: "Street address line of the primary residence."
+      - name: city
+        description: "City of the primary residence."
+      - name: state
+        description: "State or province of the primary residence."
+      - name: postal_code
+        description: "Postal or ZIP code of the primary residence."
+      - name: customer_segment
+        description: "Marketing/value segment: mass, affluent, or private."
+      - name: risk_segment
+        description: "Internal credit/behavioral risk tier assigned to the customer."
+      - name: kyc_status
+        description: "Know-Your-Customer verification status: verified, pending, or failed."
+      - name: acquisition_channel
+        description: "Channel through which the customer was first acquired (e.g. branch, online)."
+      - name: acquisition_date
+        description: "Date the customer relationship began."
+      - name: tenure_months
+        description: "Length of the relationship in whole months since acquisition_date."
+      - name: is_active
+        description: "True if the customer currently holds at least one active account."
+
+  - name: dim_account
+    description: "Conformed account dimension, one row per account. Account type, product linkage, status, and lifecycle dates."
+    columns:
+      - name: account_key
+        description: "Primary key. Surrogate key hashed from account_id."
+        data_tests: [unique, not_null]
+      - name: account_id
+        description: "Natural/business key for the account from the source system."
+      - name: customer_key
+        description: "Foreign key to dim_customer (account owner)."
+      - name: product_key
+        description: "Foreign key to dim_product (the product the account is opened under)."
+      - name: account_type
+        description: "High-level account type: checking, savings, cd, credit_card, loan, or mortgage."
+      - name: account_subtype
+        description: "Finer product variant within the account_type (e.g. student checking, jumbo cd)."
+      - name: account_status
+        description: "Current lifecycle status: open, dormant, closed, or charged_off."
+      - name: currency_code
+        description: "ISO 4217 currency the account is denominated in."
+      - name: open_date
+        description: "Date the account was opened."
+      - name: close_date
+        description: "Date the account was closed; null while still open."
+      - name: account_age_months
+        description: "Whole months from open_date to close_date (or today if still open)."
+      - name: is_active
+        description: "True when account_status indicates the account is currently open/active."
+
+  - name: dim_product
+    description: "Product catalog dimension, one row per banking product. Drives product-family and product-category reporting."
+    columns:
+      - name: product_key
+        description: "Primary key. Surrogate key hashed from product_id."
+        data_tests: [unique, not_null]
+      - name: product_id
+        description: "Natural/business key for the product."
+      - name: product_name
+        description: "Display name of the product."
+      - name: product_family
+        description: "Top-level grouping: deposit, lending, or card."
+      - name: product_category
+        description: "Reporting category, e.g. checking, savings, cd, mortgage, personal_loan, credit_card."
+      - name: base_interest_rate
+        description: "Headline/base annual interest rate associated with the product."
+      - name: rate_type
+        description: "Whether the rate is fixed or variable."
+      - name: fee_schedule_code
+        description: "Reference code linking to the product's fee schedule."
+      - name: is_active
+        description: "True if the product is currently offered."
+
+  - name: dim_branch
+    description: "Branch/location dimension, one row per banking location. Geographic and organizational grain for performance reporting."
+    columns:
+      - name: branch_key
+        description: "Primary key. Surrogate key hashed from branch_id."
+        data_tests: [unique, not_null]
+      - name: branch_id
+        description: "Natural/business key for the branch."
+      - name: branch_name
+        description: "Display name of the branch."
+      - name: branch_type
+        description: "Branch format: full_service, express, or atm_only."
+      - name: address_line
+        description: "Street address of the branch."
+      - name: city
+        description: "City the branch is located in."
+      - name: state
+        description: "State or province the branch is located in."
+      - name: postal_code
+        description: "Postal or ZIP code of the branch."
+      - name: region
+        description: "Higher-level region the branch rolls up to."
+      - name: market
+        description: "Local market/metro grouping for the branch."
+      - name: opened_date
+        description: "Date the branch opened."
+      - name: is_active
+        description: "True if the branch is currently operating."
+
+  - name: dim_channel
+    description: "Interaction channel dimension. Supports channel-mix and digital-adoption analysis."
+    columns:
+      - name: channel_key
+        description: "Primary key. Surrogate key hashed from channel_id."
+        data_tests: [unique, not_null]
+      - name: channel_id
+        description: "Natural/business key for the channel."
+      - name: channel_name
+        description: "Channel name: branch, atm, online, mobile, call_center, or pos."
+      - name: channel_group
+        description: "Channel grouping: physical, digital, or assisted."
+      - name: is_digital
+        description: "True for self-service digital channels (online, mobile)."
+
+  - name: dim_transaction_type
+    description: "Reference dimension categorizing transactions and their accounting direction."
+    columns:
+      - name: transaction_type_key
+        description: "Primary key. Surrogate key hashed from transaction_type_id."
+        data_tests: [unique, not_null]
+      - name: transaction_type_id
+        description: "Natural/business key for the transaction type."
+      - name: transaction_type_name
+        description: "Display name of the transaction type."
+      - name: transaction_category
+        description: "Grouping: deposit, withdrawal, transfer, fee, interest, or purchase."
+      - name: direction
+        description: "Accounting direction relative to the account: credit (inflow) or debit (outflow)."
+      - name: is_fee
+        description: "True when the transaction type represents a fee charged to the customer."
+      - name: is_interest
+        description: "True when the transaction type represents an interest posting."
+
+  - name: dim_employee
+    description: "Staff dimension, one row per employee. Supports sales and service attribution at the branch level."
+    columns:
+      - name: employee_key
+        description: "Primary key. Surrogate key hashed from employee_id."
+        data_tests: [unique, not_null]
+      - name: employee_id
+        description: "Natural/business key for the employee."
+      - name: first_name
+        description: "Employee given name."
+      - name: last_name
+        description: "Employee family name."
+      - name: full_name
+        description: "Concatenation of first and last name for display."
+      - name: job_title
+        description: "Employee job title."
+      - name: role_type
+        description: "Functional role: relationship_manager, loan_officer, teller, or advisor."
+      - name: branch_key
+        description: "Foreign key to dim_branch (the employee's home branch)."
+      - name: hire_date
+        description: "Date the employee was hired."
+      - name: is_active
+        description: "True if the employee is currently employed."
+
+  - name: dim_merchant
+    description: "Merchant dimension for card-spend analytics, including MCC classification."
+    columns:
+      - name: merchant_key
+        description: "Primary key. Surrogate key hashed from merchant_id."
+        data_tests: [unique, not_null]
+      - name: merchant_id
+        description: "Natural/business key for the merchant."
+      - name: merchant_name
+        description: "Display name of the merchant."
+      - name: mcc_code
+        description: "Merchant Category Code (ISO 18245) classifying the merchant's business."
+      - name: mcc_description
+        description: "Human-readable label for the MCC, e.g. grocery, travel, dining."
+      - name: merchant_city
+        description: "City where the merchant is located."
+      - name: merchant_state
+        description: "State or province where the merchant is located."
+      - name: merchant_country
+        description: "Country where the merchant is located."

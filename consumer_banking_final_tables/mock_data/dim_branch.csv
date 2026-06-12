@@ -1,0 +1,16 @@
+branch_key,branch_id,branch_name,branch_type,address_line,city,state,postal_code,region,market,opened_date,is_active
+5ad250663fc82bab59adcb856c81472a,BR001,Boston Main Branch,full_service,419 Market St,Boston,MA,42098,Northeast,Boston Metro,2002-03-24,true
+3bcfd3c1492ea95028552966c0a9f692,BR002,New York Main Branch,full_service,8945 Main St,New York,NY,87397,Northeast,New York Metro,2008-01-01,true
+1cdfffbb030617fac6873d6f46463a9e,BR003,Philadelphia Downtown Branch,full_service,3592 Oak St,Philadelphia,PA,76237,Northeast,Philadelphia Metro,2014-01-18,true
+db24eef1f276332a5fa390ff1a3c9684,BR004,Atlanta Main Branch,full_service,8938 Elm St,Atlanta,GA,38893,Southeast,Atlanta Metro,2009-10-09,true
+7bc4c7afc93126be21ad28290b26e90f,BR005,Miami Main Branch,full_service,2625 Elm St,Miami,FL,54597,Southeast,Miami Metro,2003-03-07,true
+2dc220ba0a154a2b1cd21e7c2e59ecfe,BR006,Charlotte Downtown Branch,express,1684 Main St,Charlotte,NC,59797,Southeast,Charlotte Metro,1998-06-28,true
+750643d3228ff50caba1cbe6c363ef93,BR007,Chicago Main Branch,express,9901 Market St,Chicago,IL,15695,Midwest,Chicago Metro,2018-08-18,true
+c504a834273a157b8b4ebba06f5e7ab6,BR008,Detroit Main Branch,full_service,6211 Main St,Detroit,MI,82357,Midwest,Detroit Metro,2004-11-20,true
+069c3241de7525587bc9c632d75355c0,BR009,Columbus Downtown Branch,express,9469 Oak St,Columbus,OH,19116,Midwest,Columbus Metro,1996-11-08,true
+dfdb5a77adc5b396203ecce84d03f26e,BR010,San Francisco Main Branch,express,1317 Oak St,San Francisco,CA,23238,West,San Francisco Metro,2007-05-15,true
+faae44f57ec6961a45c55dbbc44c2e2e,BR011,Seattle Main Branch,express,2674 Market St,Seattle,WA,56566,West,Seattle Metro,2001-11-09,true
+e2083749cbf646fe2373a4cf6592d995,BR012,Denver Downtown Branch,full_service,9990 Oak St,Denver,CO,80010,West,Denver Metro,2018-04-06,true
+707944d3b1b4ac6acc44584953f9829a,BR013,Dallas Main Branch,atm_only,6226 Market St,Dallas,TX,93886,Southwest,Dallas Metro,2017-09-08,true
+d5634f0810004204020a9263da1362e0,BR014,Phoenix Main Branch,express,926 Oak St,Phoenix,AZ,14207,Southwest,Phoenix Metro,2020-06-13,true
+bd13ca3a5918c88b12a70fa056b8438c,BR015,Austin Downtown Branch,express,1094 Oak St,Austin,TX,84341,Southwest,Austin Metro,2017-06-07,true
